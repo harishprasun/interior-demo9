@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob: https://raw.githubusercontent.com; media-src 'self' blob: https://raw.githubusercontent.com; connect-src 'self' https://api.github.com; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Website editor</title>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body>
+<!-- sign in -->
+<section id="login" class="login">
+  <form class="login-card" id="loginForm" autocomplete="on">
+    <div class="login-mark" aria-hidden="true"></div>
+    <h1>Website editor</h1>
+    <p class="muted" id="loginLead">Sign in to edit and publish your website.</p>
+    <div class="tabs" role="tablist">
+      <button type="button" role="tab" aria-selected="true" data-role="customer">Business owner</button>
+      <button type="button" role="tab" aria-selected="false" data-role="owner">Website provider</button>
+    </div>
+    <label for="lgKey" class="role-c">Website ID <small>(the part after <code>?c=</code> in your link)</small></label>
+    <input id="lgKey" class="role-c" name="username" autocomplete="username" spellcheck="false" autocapitalize="off" maxlength="48">
+    <label for="lgPw">Password</label>
+    <input id="lgPw" type="password" name="password" autocomplete="current-password" maxlength="128" required>
+    <button class="b b-pri" type="submit" id="lgBtn">Sign in</button>
+    <p class="msg" id="lgMsg" role="alert"></p>
+    <p class="tiny muted">Your password never leaves this device. Wrong passwords lock sign-in for a while.</p>
+  </form>
+</section>
+
+<!-- editor -->
+<div id="app" class="app" hidden>
+  <header class="top">
+    <button class="ib only-sm" id="sideBtn" type="button" aria-label="Open panel" aria-controls="side" aria-expanded="false">☰</button>
+    <b class="top-brand" id="siteName">Website</b>
+    <label class="sr" for="pageSel">Page</label>
+    <select id="pageSel" class="top-sel"></select>
+    <div class="dev" role="group" aria-label="Preview size">
+      <button type="button" data-dev="d" aria-pressed="true" title="Laptop / desktop">🖥<span class="sr">Desktop</span></button>
+      <button type="button" data-dev="t" aria-pressed="false" title="Tablet">▭<span class="sr">Tablet</span></button>
+      <button type="button" data-dev="m" aria-pressed="false" title="Mobile">▯<span class="sr">Mobile</span></button>
+    </div>
+    <span class="grow"></span>
+    <span class="status" id="status" role="status" aria-live="polite">No changes</span>
+    <a class="b b-ghost hide-sm" id="viewLive" target="_blank" rel="noopener">View live</a>
+    <button class="b b-pri" type="button" id="publishBtn">Publish</button>
+    <button class="ib" type="button" id="logoutBtn" title="Sign out" aria-label="Sign out">⏻</button>
+  </header>
+  <aside class="side" id="side">
+    <nav class="side-tabs" role="tablist" aria-label="Editor panels">
+      <button role="tab" aria-selected="true" data-tab="edit">Edit</button>
+      <button role="tab" aria-selected="false" data-tab="sections">Sections</button>
+      <button role="tab" aria-selected="false" data-tab="business">Business</button>
+      <button role="tab" aria-selected="false" data-tab="theme">Theme</button>
+      <button role="tab" aria-selected="false" data-tab="media">Media</button>
+      <button role="tab" aria-selected="false" data-tab="pages">Pages</button>
+      <button role="tab" aria-selected="false" data-tab="settings">Settings</button>
+    </nav>
+    <div class="panel" data-panel="edit" id="pEdit"></div>
+    <div class="panel" data-panel="sections" id="pSections" hidden></div>
+    <div class="panel" data-panel="business" id="pBusiness" hidden></div>
+    <div class="panel" data-panel="theme" id="pTheme" hidden></div>
+    <div class="panel" data-panel="media" id="pMedia" hidden></div>
+    <div class="panel" data-panel="pages" id="pPages" hidden></div>
+    <div class="panel" data-panel="settings" id="pSettings" hidden></div>
+  </aside>
+  <main class="stage" id="stage">
+    <div class="frame" id="frameWrap" data-dev="d"><iframe id="pv" title="Website preview"></iframe></div>
+  </main>
+</div>
+
+<dialog id="dlg" class="dlg"><form method="dialog" class="dlg-in" id="dlgBody"></form></dialog>
+
+<script src="../assets/js/site-config.js"></script>
+<script src="../assets/js/vault.js"></script>
+<script src="../assets/js/gh.js"></script>
+<script src="../assets/js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Provider tools</title>
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/admin.css">
+</head>
+<body>
+<div class="owner">
+  <header><h1>Provider tools</h1><span class="grow"></span><a class="b" href="../">Website editor</a><a class="b" href="tenants-template.xlsx" download>Download Excel template</a></header>
+
+  <section class="card" id="cSign">
+    <h2>Sign in</h2>
+    <p class="muted" id="signLead">Checking set-up…</p>
+    <form id="fSign" hidden><label for="opw">Provider password</label><input id="opw" type="password" autocomplete="current-password" required maxlength="128"><div class="dlg-foot"><button class="b b-pri">Sign in</button></div><p class="msg" id="mSign" role="alert"></p></form>
+    <form id="fSetup" hidden>
+      <div class="hint">First-time set-up. This connects the site to your GitHub repository so customers can publish. Create a <b>fine-grained personal access token</b> on GitHub with access to <b>only this repository</b> and the permission <b>Contents: Read and write</b>.</div>
+      <div class="two"><div><label for="ro">GitHub user or organisation</label><input id="ro" required pattern="[\w.-]+" maxlength="60"></div><div><label for="rn">Repository name</label><input id="rn" required pattern="[\w.-]+" maxlength="100"></div></div>
+      <div class="two"><div><label for="rb">Branch</label><input id="rb" value="main" required pattern="[\w.-]+"></div><div><label for="rt">Access token</label><input id="rt" type="password" required autocomplete="off" maxlength="300"></div></div>
+      <div class="two"><div><label for="p1">New provider password (10+ characters, letters and numbers)</label><input id="p1" type="password" required autocomplete="new-password" maxlength="128"></div><div><label for="p2">Repeat password</label><input id="p2" type="password" required autocomplete="new-password" maxlength="128"></div></div>
+      <div class="dlg-foot"><button class="b b-pri">Connect GitHub</button></div><p class="msg" id="mSetup" role="alert"></p>
+    </form>
+    <p class="tiny muted">Offline? You can still import the Excel sheet below and download each customer file to upload by hand.</p>
+  </section>
+
+  <section class="card">
+    <h2>1 · Import customers from Excel</h2>
+    <p class="muted">Fill one row per customer in <code>tenants.xlsx</code> (or a .csv with the same headings). The file is read on this computer only.</p>
+    <input type="file" id="xf" accept=".xlsx,.csv">
+    <div id="imp"></div>
+  </section>
+
+  <section class="card">
+    <h2>2 · Customer websites</h2>
+    <div class="dlg-foot"><button class="b b-sm" id="refresh" type="button">Refresh list</button></div>
+    <div id="list"><p class="muted">Sign in to see published customers.</p></div>
+  </section>
+</div>
+<dialog id="dlg" class="dlg"><form method="dialog" class="dlg-in" id="dlgBody"></form></dialog>
+<script src="../../assets/js/site-config.js"></script>
+<script src="../../assets/js/vault.js"></script>
+<script src="../../assets/js/gh.js"></script>
+<script src="../../assets/js/xlsx-lite.js"></script>
+<script src="../../assets/js/owner.js"></script>
+</body>
+</html>

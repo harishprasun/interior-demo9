@@ -1,0 +1,471 @@
+[
+ {
+  "id": "home",
+  "path": "index.html",
+  "label": "Home",
+  "group": "main",
+  "sections": []
+ },
+ {
+  "id": "about",
+  "path": "about/index.html",
+  "label": "About Us",
+  "group": "main",
+  "sections": []
+ },
+ {
+  "id": "services",
+  "path": "services/index.html",
+  "label": "Services",
+  "group": "main",
+  "sections": []
+ },
+ {
+  "id": "hub-home",
+  "path": "services/home-interior/index.html",
+  "label": "Home Interior",
+  "group": "home",
+  "sections": []
+ },
+ {
+  "id": "home-interior-style",
+  "path": "services/home-interior/interior-style/index.html",
+  "label": "Interior Style",
+  "group": "home",
+  "sections": []
+ },
+ {
+  "id": "home-wardrobes-and-loft",
+  "path": "services/home-interior/wardrobes-and-loft/index.html",
+  "label": "Wardrobes And Loft",
+  "group": "home",
+  "sections": []
+ },
+ {
+  "id": "home-crockery-unit",
+  "path": "services/home-interior/crockery-unit/index.html",
+  "label": "Crockery Unit",
+  "group": "home",
+  "sections": []
+ },
+ {
+  "id": "home-living-room-interior",
+  "path": "services/home-interior/living-room-interior/index.html",
+  "label": "Living Room Interior",
+  "group": "home",
+  "sections": []
+ },
+ {
+  "id": "home-electrical-and-plumbing-work",
+  "path": "services/home-interior/electrical-and-plumbing-work/index.html",
+  "label": "Electrical and Plumbing Work",
+  "group": "home",
+  "sections": []
+ },
+ {
+  "id": "home-bathroom-interior",
+  "path": "services/home-interior/bathroom-interior/index.html",
+  "label": "Bathroom Interior",
+  "group": "home",
+  "sections": []
+ },
+ {
+  "id": "home-wallpaper-design",
+  "path": "services/home-interior/wallpaper-design/index.html",
+  "label": "WallPaper Design",
+  "group": "home",
+  "sections": []
+ },
+ {
+  "id": "home-modular-kitchen-design",
+  "path": "services/home-interior/modular-kitchen-design/index.html",
+  "label": "Modular Kitchen Design",
+  "group": "home",
+  "sections": []
+ },
+ {
+  "id": "home-tv-unit",
+  "path": "services/home-interior/tv-unit/index.html",
+  "label": "TV Unit",
+  "group": "home",
+  "sections": []
+ },
+ {
+  "id": "home-outdoor-utility-area-space-planning",
+  "path": "services/home-interior/outdoor-utility-area-space-planning/index.html",
+  "label": "Outdoor Utility Area Space Planning",
+  "group": "home",
+  "sections": []
+ },
+ {
+  "id": "home-dining-room-interior",
+  "path": "services/home-interior/dining-room-interior/index.html",
+  "label": "Dining Room Interior",
+  "group": "home",
+  "sections": []
+ },
+ {
+  "id": "home-bed-room-interior",
+  "path": "services/home-interior/bed-room-interior/index.html",
+  "label": "Bed Room Interior",
+  "group": "home",
+  "sections": []
+ },
+ {
+  "id": "home-indoor-space-planning",
+  "path": "services/home-interior/indoor-space-planning/index.html",
+  "label": "Indoor Space Planning",
+  "group": "home",
+  "sections": []
+ },
+ {
+  "id": "home-home-painting-services",
+  "path": "services/home-interior/home-painting-services/index.html",
+  "label": "Home Painting Services",
+  "group": "home",
+  "sections": []
+ },
+ {
+  "id": "home-pooja-unit",
+  "path": "services/home-interior/pooja-unit/index.html",
+  "label": "Pooja Unit",
+  "group": "home",
+  "sections": []
+ },
+ {
+  "id": "hub-office",
+  "path": "services/office-interior/index.html",
+  "label": "Office Interior",
+  "group": "office",
+  "sections": []
+ },
+ {
+  "id": "office-glazing-cladding",
+  "path": "services/office-interior/glazing-cladding/index.html",
+  "label": "Glazing Cladding",
+  "group": "office",
+  "sections": []
+ },
+ {
+  "id": "office-false-ceiling",
+  "path": "services/office-interior/false-ceiling/index.html",
+  "label": "False Ceiling",
+  "group": "office",
+  "sections": []
+ },
+ {
+  "id": "office-flooring-designs",
+  "path": "services/office-interior/flooring-designs/index.html",
+  "label": "Flooring Designs",
+  "group": "office",
+  "sections": []
+ },
+ {
+  "id": "office-cctv",
+  "path": "services/office-interior/cctv/index.html",
+  "label": "CCTV",
+  "group": "office",
+  "sections": []
+ },
+ {
+  "id": "office-access-control-system",
+  "path": "services/office-interior/access-control-system/index.html",
+  "label": "Access Control System",
+  "group": "office",
+  "sections": []
+ },
+ {
+  "id": "office-havc-works",
+  "path": "services/office-interior/havc-works/index.html",
+  "label": "HAVC Works",
+  "group": "office",
+  "sections": []
+ },
+ {
+  "id": "office-door-system",
+  "path": "services/office-interior/door-system/index.html",
+  "label": "Door System",
+  "group": "office",
+  "sections": []
+ },
+ {
+  "id": "office-cabin-and-partitions",
+  "path": "services/office-interior/cabin-and-partitions/index.html",
+  "label": "Cabin And Partitions",
+  "group": "office",
+  "sections": []
+ },
+ {
+  "id": "office-wall-designs",
+  "path": "services/office-interior/wall-designs/index.html",
+  "label": "Wall Designs",
+  "group": "office",
+  "sections": []
+ },
+ {
+  "id": "office-fire-and-safety",
+  "path": "services/office-interior/fire-and-safety/index.html",
+  "label": "Fire and Safety",
+  "group": "office",
+  "sections": []
+ },
+ {
+  "id": "office-lights-works",
+  "path": "services/office-interior/lights-works/index.html",
+  "label": "Lights Works",
+  "group": "office",
+  "sections": []
+ },
+ {
+  "id": "office-network-control",
+  "path": "services/office-interior/network-control/index.html",
+  "label": "Network Control",
+  "group": "office",
+  "sections": []
+ },
+ {
+  "id": "office-video-conferencing-works",
+  "path": "services/office-interior/video-conferencing-works/index.html",
+  "label": "Video Conferencing Works",
+  "group": "office",
+  "sections": []
+ },
+ {
+  "id": "hub-commercial",
+  "path": "services/commercial-interior/index.html",
+  "label": "Commercial Interior",
+  "group": "commercial",
+  "sections": []
+ },
+ {
+  "id": "commercial-glazing-cladding",
+  "path": "services/commercial-interior/glazing-cladding/index.html",
+  "label": "Glazing Cladding",
+  "group": "commercial",
+  "sections": []
+ },
+ {
+  "id": "commercial-false-ceiling",
+  "path": "services/commercial-interior/false-ceiling/index.html",
+  "label": "False Ceiling",
+  "group": "commercial",
+  "sections": []
+ },
+ {
+  "id": "commercial-flooring-designs",
+  "path": "services/commercial-interior/flooring-designs/index.html",
+  "label": "Flooring Designs",
+  "group": "commercial",
+  "sections": []
+ },
+ {
+  "id": "commercial-cctv",
+  "path": "services/commercial-interior/cctv/index.html",
+  "label": "CCTV",
+  "group": "commercial",
+  "sections": []
+ },
+ {
+  "id": "commercial-access-control-system",
+  "path": "services/commercial-interior/access-control-system/index.html",
+  "label": "Access Control System",
+  "group": "commercial",
+  "sections": []
+ },
+ {
+  "id": "commercial-havc-works",
+  "path": "services/commercial-interior/havc-works/index.html",
+  "label": "HAVC Works",
+  "group": "commercial",
+  "sections": []
+ },
+ {
+  "id": "commercial-door-system",
+  "path": "services/commercial-interior/door-system/index.html",
+  "label": "Door System",
+  "group": "commercial",
+  "sections": []
+ },
+ {
+  "id": "commercial-cabin-and-partitions",
+  "path": "services/commercial-interior/cabin-and-partitions/index.html",
+  "label": "Cabin And Partitions",
+  "group": "commercial",
+  "sections": []
+ },
+ {
+  "id": "commercial-wall-designs",
+  "path": "services/commercial-interior/wall-designs/index.html",
+  "label": "Wall Designs",
+  "group": "commercial",
+  "sections": []
+ },
+ {
+  "id": "commercial-fire-and-safety",
+  "path": "services/commercial-interior/fire-and-safety/index.html",
+  "label": "Fire and Safety",
+  "group": "commercial",
+  "sections": []
+ },
+ {
+  "id": "commercial-lights-works",
+  "path": "services/commercial-interior/lights-works/index.html",
+  "label": "Lights Works",
+  "group": "commercial",
+  "sections": []
+ },
+ {
+  "id": "commercial-network-control",
+  "path": "services/commercial-interior/network-control/index.html",
+  "label": "Network Control",
+  "group": "commercial",
+  "sections": []
+ },
+ {
+  "id": "commercial-video-conferencing-works",
+  "path": "services/commercial-interior/video-conferencing-works/index.html",
+  "label": "Video Conferencing Works",
+  "group": "commercial",
+  "sections": []
+ },
+ {
+  "id": "projects",
+  "path": "projects/index.html",
+  "label": "Projects",
+  "group": "main",
+  "sections": []
+ },
+ {
+  "id": "proj-anna-nagar-3bhk-residence",
+  "path": "projects/anna-nagar-3bhk-residence/index.html",
+  "label": "Warm contemporary 3BHK",
+  "group": "projects",
+  "sections": []
+ },
+ {
+  "id": "proj-velachery-modular-kitchen",
+  "path": "projects/velachery-modular-kitchen/index.html",
+  "label": "Island kitchen refresh",
+  "group": "projects",
+  "sections": []
+ },
+ {
+  "id": "proj-adyar-villa-living-spaces",
+  "path": "projects/adyar-villa-living-spaces/index.html",
+  "label": "Garden villa living spaces",
+  "group": "projects",
+  "sections": []
+ },
+ {
+  "id": "proj-omr-tech-office",
+  "path": "projects/omr-tech-office/index.html",
+  "label": "Studio office for a tech team",
+  "group": "projects",
+  "sections": []
+ },
+ {
+  "id": "proj-t-nagar-boutique-store",
+  "path": "projects/t-nagar-boutique-store/index.html",
+  "label": "Boutique store fit-out",
+  "group": "projects",
+  "sections": []
+ },
+ {
+  "id": "proj-ecr-restaurant",
+  "path": "projects/ecr-restaurant/index.html",
+  "label": "Coastal restaurant interior",
+  "group": "projects",
+  "sections": []
+ },
+ {
+  "id": "gallery",
+  "path": "gallery/index.html",
+  "label": "Gallery",
+  "group": "main",
+  "sections": []
+ },
+ {
+  "id": "process",
+  "path": "process/index.html",
+  "label": "Our Process",
+  "group": "main",
+  "sections": []
+ },
+ {
+  "id": "pricing",
+  "path": "pricing/index.html",
+  "label": "Pricing",
+  "group": "main",
+  "sections": []
+ },
+ {
+  "id": "testimonials",
+  "path": "testimonials/index.html",
+  "label": "Testimonials",
+  "group": "main",
+  "sections": []
+ },
+ {
+  "id": "faq",
+  "path": "faq/index.html",
+  "label": "FAQ",
+  "group": "main",
+  "sections": []
+ },
+ {
+  "id": "contact",
+  "path": "contact/index.html",
+  "label": "Contact Us",
+  "group": "main",
+  "sections": []
+ },
+ {
+  "id": "sitemap",
+  "path": "sitemap/index.html",
+  "label": "Sitemap",
+  "group": "legal",
+  "sections": []
+ },
+ {
+  "id": "privacy-policy",
+  "path": "privacy-policy/index.html",
+  "label": "Privacy Policy",
+  "group": "legal",
+  "sections": []
+ },
+ {
+  "id": "terms-and-conditions",
+  "path": "terms-and-conditions/index.html",
+  "label": "Terms & Conditions",
+  "group": "legal",
+  "sections": []
+ },
+ {
+  "id": "cookie-policy",
+  "path": "cookie-policy/index.html",
+  "label": "Cookie Policy",
+  "group": "legal",
+  "sections": []
+ },
+ {
+  "id": "disclaimer",
+  "path": "disclaimer/index.html",
+  "label": "Disclaimer",
+  "group": "legal",
+  "sections": []
+ },
+ {
+  "id": "refund-and-return-policy",
+  "path": "refund-and-return-policy/index.html",
+  "label": "Refund & Return Policy",
+  "group": "legal",
+  "sections": []
+ },
+ {
+  "id": "404",
+  "path": "404.html",
+  "label": "Not found",
+  "group": "system",
+  "sections": []
+ }
+]

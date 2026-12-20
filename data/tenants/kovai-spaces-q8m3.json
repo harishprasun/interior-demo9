@@ -1,0 +1,65 @@
+{
+ "key": "kovai-spaces-q8m3",
+ "status": "active",
+ "expires": "",
+ "repo": null,
+ "profile": {
+  "business": {
+   "name": "Kovai Spaces",
+   "tagline": "Workplaces and homes, thoughtfully built",
+   "principal": "S. Arun",
+   "phone": "+91 90000 22222",
+   "whatsapp": "919000022222",
+   "email": "studio@kovaispaces.example",
+   "address": "45 Sample Street, RS Puram",
+   "city": "Coimbatore",
+   "state": "Tamil Nadu",
+   "pincode": "641002",
+   "hours": "Mon–Sat, 10 am – 7 pm",
+   "areas": [
+    "RS Puram",
+    "Saibaba Colony",
+    "Peelamedu",
+    "Race Course"
+   ],
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=RS+Puram+Coimbatore",
+   "mapQuery": "RS Puram, Coimbatore"
+  },
+  "social": {
+   "facebook": "https://www.facebook.com/",
+   "instagram": "https://www.instagram.com/",
+   "youtube": "https://www.youtube.com/",
+   "pinterest": "",
+   "linkedin": ""
+  },
+  "theme": {
+   "preset": "indigo",
+   "colors": {
+    "bg": "#f2f1f6",
+    "surface": "#fbfbfe",
+    "ink": "#15162a",
+    "muted": "#5d5f74",
+    "brand": "#27306b",
+    "accent": "#c19a55",
+    "line": "#dcdcea"
+   },
+   "fonts": {
+    "display": "Marcellus",
+    "body": "Manrope"
+   }
+  }
+ },
+ "owner": {
+  "visiblePages": null,
+  "allowedHosts": [],
+  "quota": {},
+  "notes": "Demo customer 2"
+ },
+ "auth": {
+  "v": 1,
+  "salt": "drUHZKodOs+ipC9p50Yajg==",
+  "iter": 310000,
+  "verifier": "TRc982G48mfOM6Z+ns9Axa4rQk0ZlZjg59aEjKEYt+g="
+ },
+ "content": {}
+}

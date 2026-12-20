@@ -1,0 +1,83 @@
+{
+ "key": "sri-homes-7k2p",
+ "status": "active",
+ "expires": "2027-06-30",
+ "repo": null,
+ "profile": {
+  "business": {
+   "name": "Sri Homes Interiors",
+   "tagline": "Interiors for modern Chennai families",
+   "principal": "R. Priya",
+   "phone": "+91 90000 11111",
+   "whatsapp": "919000011111",
+   "email": "hello@srihomes.example",
+   "address": "12 Example Road, Velachery",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "pincode": "600042",
+   "hours": "Mon–Sat, 9:30 am – 7:30 pm",
+   "areas": [
+    "Velachery",
+    "Medavakkam",
+    "Pallikaranai",
+    "OMR"
+   ],
+   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Velachery+Chennai",
+   "mapQuery": "Velachery, Chennai"
+  },
+  "social": {
+   "facebook": "",
+   "instagram": "https://www.instagram.com/",
+   "youtube": "",
+   "pinterest": "",
+   "linkedin": ""
+  },
+  "theme": {
+   "preset": "terracotta",
+   "colors": {
+    "bg": "#f7f1ea",
+    "surface": "#fffbf6",
+    "ink": "#24170f",
+    "muted": "#6e5d52",
+    "brand": "#9c4a2f",
+    "accent": "#c99a4b",
+    "line": "#eadccd"
+   },
+   "fonts": {
+    "display": "Cormorant Garamond",
+    "body": "Jost"
+   }
+  }
+ },
+ "owner": {
+  "visiblePages": [
+   "home",
+   "contact",
+   "sitemap",
+   "privacy-policy",
+   "terms-and-conditions",
+   "cookie-policy",
+   "disclaimer",
+   "refund-and-return-policy",
+   "about",
+   "projects",
+   "gallery",
+   "hub-home",
+   "home-modular-kitchen-design",
+   "home-wardrobes-and-loft",
+   "home-pooja-unit",
+   "home-living-room-interior",
+   "home-bed-room-interior"
+  ],
+  "allowedHosts": [],
+  "quota": {},
+  "notes": "Demo customer 1"
+ },
+ "auth": {
+  "v": 1,
+  "salt": "pkS9jcxUsGcsdK89BSQQEQ==",
+  "iter": 310000,
+  "verifier": "SEMD7R6r18HnyakU45M1oLSAqkphvAH6CiYAXExWG3c="
+ },
+ "content": {}
+}

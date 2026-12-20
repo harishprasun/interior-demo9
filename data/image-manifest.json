@@ -1,0 +1,2490 @@
+{
+  "note": "Every photo is a freely licensed image from Unsplash (unsplash.com/license) or Pexels (pexels.com/license), downloaded and stored locally. Files are renamed (hashed) inside assets/m/.",
+  "closest_match_notes": {
+    "wallpaper-design": "No true wallpaper photo was available; feature walls, gallery walls and panelling are used as the closest match.",
+    "havc-works": "Only two HVAC-specific photos; the remaining slots use office ceilings with AC diffusers.",
+    "electrical-and-plumbing-work": "Generic electrician and plumber photos; replace with your own site photos when available."
+  },
+  "images": [
+    {
+      "name": "living-01",
+      "alt": "Bright living room with a soft grey sofa and layered cushions",
+      "services": [
+        "living-room",
+        "interior-style"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0",
+      "source_page": "https://unsplash.com/photos/1600210492486-724fe5c67fb0",
+      "files": {
+        "1200x1600": "assets/m/6f930834757c6f.webp",
+        "1200x900": "assets/m/f51dce6769898b.webp",
+        "1920x1080": "assets/m/048dcdd798b595.webp",
+        "1920x800": "assets/m/d5b05477084b8d.webp",
+        "720x900": "assets/m/fc965775170bca.webp",
+        "750x1334": "assets/m/2dd2938e1c946f.webp",
+        "960x960": "assets/m/f0a308072832b5.webp",
+        "full": "assets/m/49c5c7dcd3ffcd.webp"
+      }
+    },
+    {
+      "name": "living-02",
+      "alt": "Open living area with neutral seating and warm wood accents",
+      "services": [
+        "living-room"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c",
+      "source_page": "https://unsplash.com/photos/1600607687939-ce8a6c25118c",
+      "files": {
+        "1200x900": "assets/m/ef517e7c575a3a.webp",
+        "1920x800": "assets/m/a45cdc8548ddb5.webp",
+        "720x900": "assets/m/5e184e6f4e399e.webp",
+        "960x960": "assets/m/a92a8a92445cf9.webp",
+        "full": "assets/m/3dfac816025314.webp"
+      }
+    },
+    {
+      "name": "living-03",
+      "alt": "Living corner with a mustard accent chair and framed art",
+      "services": [
+        "living-room",
+        "interior-style"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7",
+      "source_page": "https://unsplash.com/photos/1586023492125-27b2c045efd7",
+      "files": {
+        "1200x900": "assets/m/98e8f9d5651d6b.webp",
+        "1920x800": "assets/m/6bb959b4fedfc2.webp",
+        "720x900": "assets/m/1bd933495c4023.webp",
+        "960x960": "assets/m/9349d0bd5c124a.webp",
+        "full": "assets/m/fe3b6f92ccab49.webp"
+      }
+    },
+    {
+      "name": "living-04",
+      "alt": "Contemporary living room with large windows and a calm palette",
+      "services": [
+        "living-room"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1616137466211-f939a420be84",
+      "source_page": "https://unsplash.com/photos/1616137466211-f939a420be84",
+      "files": {
+        "1200x900": "assets/m/4902482b6e6daf.webp",
+        "1920x800": "assets/m/8b2de5f8b8faa3.webp",
+        "720x900": "assets/m/ef184abc3e2710.webp",
+        "960x960": "assets/m/5496aaaa813c57.webp",
+        "full": "assets/m/cb4cddef416835.webp"
+      }
+    },
+    {
+      "name": "living-05",
+      "alt": "Styled living room with terracotta tones and indoor plants",
+      "services": [
+        "interior-style",
+        "living-room"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace",
+      "source_page": "https://unsplash.com/photos/1616486338812-3dadae4b4ace",
+      "files": {
+        "1200x1600": "assets/m/851162ad00c6ac.webp",
+        "1200x900": "assets/m/e797c722eb221c.webp",
+        "1920x1080": "assets/m/102e86510957ca.webp",
+        "1920x800": "assets/m/46adb5f5493222.webp",
+        "720x900": "assets/m/f2ca7f66f1dd68.webp",
+        "750x1334": "assets/m/14fbd6db22ec6d.webp",
+        "960x960": "assets/m/1309372ccfd9a5.webp",
+        "full": "assets/m/b4395c04b3eed3.webp"
+      }
+    },
+    {
+      "name": "living-06",
+      "alt": "Living room with curved mirrors and a cream sofa",
+      "services": [
+        "interior-style"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6",
+      "source_page": "https://unsplash.com/photos/1618221195710-dd6b41faaea6",
+      "files": {
+        "1200x900": "assets/m/5dd0684af3cf62.webp",
+        "1920x800": "assets/m/8537c255f3ac7c.webp",
+        "720x900": "assets/m/64884f8a0f0642.webp",
+        "960x960": "assets/m/e488ee5a0d5cfc.webp",
+        "full": "assets/m/871692d798c06f.webp"
+      }
+    },
+    {
+      "name": "living-07",
+      "alt": "Living room with rattan pendants and green plants",
+      "services": [
+        "interior-style",
+        "living-room"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1615529182904-14819c35db37",
+      "source_page": "https://unsplash.com/photos/1615529182904-14819c35db37",
+      "files": {
+        "1200x900": "assets/m/a8588fcf542464.webp",
+        "1920x800": "assets/m/61ffc7626eac12.webp",
+        "720x900": "assets/m/f14190e036522f.webp",
+        "960x960": "assets/m/a82ee5b172bc79.webp",
+        "full": "assets/m/74f8381a0ff959.webp"
+      }
+    },
+    {
+      "name": "living-08",
+      "alt": "Deep green feature wall behind a low sofa",
+      "services": [
+        "wall-designs",
+        "interior-style",
+        "home-painting"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1618219740975-d40978bb7378",
+      "source_page": "https://unsplash.com/photos/1618219740975-d40978bb7378",
+      "files": {
+        "1200x900": "assets/m/2c63551373ba0b.webp",
+        "1920x800": "assets/m/62c9f56bcf7cd1.webp",
+        "720x900": "assets/m/da865285400972.webp",
+        "960x960": "assets/m/477543603c7b0e.webp",
+        "full": "assets/m/06c9df44578c27.webp"
+      }
+    },
+    {
+      "name": "living-09",
+      "alt": "Spacious living hall with arched windows and a fireplace wall",
+      "services": [
+        "living-room"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1600210491892-03d54c0aaf87",
+      "source_page": "https://unsplash.com/photos/1600210491892-03d54c0aaf87",
+      "files": {
+        "1200x1600": "assets/m/40c534d7485dfc.webp",
+        "1200x900": "assets/m/1daad58e077255.webp",
+        "1920x1080": "assets/m/a556349b148686.webp",
+        "1920x800": "assets/m/3b110d197e9acb.webp",
+        "720x900": "assets/m/70706652384a96.webp",
+        "750x1334": "assets/m/0122a93b21f2b2.webp",
+        "960x960": "assets/m/b8e795a0112191.webp",
+        "full": "assets/m/526a48afce2538.webp"
+      }
+    },
+    {
+      "name": "living-10",
+      "alt": "Double-height living room with tall windows",
+      "services": [
+        "living-room",
+        "indoor-space-planning"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1564078516393-cf04bd966897",
+      "source_page": "https://unsplash.com/photos/1564078516393-cf04bd966897",
+      "files": {
+        "1200x900": "assets/m/de6e050681be75.webp",
+        "1920x800": "assets/m/53c45fa88413db.webp",
+        "720x900": "assets/m/d926aef5dd97db.webp",
+        "960x960": "assets/m/40cdf59cd70ca7.webp",
+        "full": "assets/m/2bf61e9cb7ce59.webp"
+      }
+    },
+    {
+      "name": "living-11",
+      "alt": "Open-plan living room with sliding doors to the garden",
+      "services": [
+        "living-room"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea",
+      "source_page": "https://unsplash.com/photos/1600566753086-00f18fb6b3ea",
+      "files": {
+        "1200x900": "assets/m/2090ea10d35a2e.webp",
+        "1920x800": "assets/m/7c43c117a4ee40.webp",
+        "720x900": "assets/m/b9b80b53ca0f63.webp",
+        "960x960": "assets/m/f814dec3f86d44.webp",
+        "full": "assets/m/d6e0d76adebb60.webp"
+      }
+    },
+    {
+      "name": "living-12",
+      "alt": "Grey sofa with a textured throw in a bright living room",
+      "services": [
+        "living-room"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92",
+      "source_page": "https://unsplash.com/photos/1583847268964-b28dc8f51f92",
+      "files": {
+        "1200x900": "assets/m/aeaf995ff2e019.webp",
+        "1920x800": "assets/m/c3576f88dbdf99.webp",
+        "720x900": "assets/m/755999374a1ba5.webp",
+        "960x960": "assets/m/57b5f7c6a1b7f8.webp",
+        "full": "assets/m/9e8ba48e631fa3.webp"
+      }
+    },
+    {
+      "name": "living-13",
+      "alt": "Living room with open shelving and a leather armchair",
+      "services": [
+        "interior-style"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1615875605825-5eb9bb5d52ac",
+      "source_page": "https://unsplash.com/photos/1615875605825-5eb9bb5d52ac",
+      "files": {
+        "1200x900": "assets/m/2e435138bc855b.webp",
+        "1920x800": "assets/m/98d6405806625e.webp",
+        "720x900": "assets/m/d3da4dd2c03e39.webp",
+        "960x960": "assets/m/cef124694fb2b2.webp",
+        "full": "assets/m/be906235b4d35e.webp"
+      }
+    },
+    {
+      "name": "living-14",
+      "alt": "Living room gallery wall above a tan sofa",
+      "services": [
+        "wallpaper-design",
+        "wall-designs"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1615876234886-fd9a39fda97f",
+      "source_page": "https://unsplash.com/photos/1615876234886-fd9a39fda97f",
+      "files": {
+        "1200x900": "assets/m/a808d00e6a9026.webp",
+        "1920x800": "assets/m/368b5222cfcd4f.webp",
+        "720x900": "assets/m/03fdd61446bbf6.webp",
+        "960x960": "assets/m/4de5dbf2627e46.webp",
+        "full": "assets/m/e9c9bf1db8329b.webp"
+      }
+    },
+    {
+      "name": "living-15",
+      "alt": "Teal feature wall with framed prints in a living room",
+      "services": [
+        "wallpaper-design",
+        "home-painting"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1615873968403-89e068629265",
+      "source_page": "https://unsplash.com/photos/1615873968403-89e068629265",
+      "files": {
+        "1200x900": "assets/m/5a81a22f4f28f5.webp",
+        "1920x800": "assets/m/0d072e9c3d7625.webp",
+        "720x900": "assets/m/ad3276ee3c5bf0.webp",
+        "960x960": "assets/m/b84b5553b282f7.webp",
+        "full": "assets/m/56ec2c2ef9a281.webp"
+      }
+    },
+    {
+      "name": "living-16",
+      "alt": "Navy blue painted wall with a warm sofa",
+      "services": [
+        "home-painting",
+        "interior-style"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1615971677499-5467cbab01c0",
+      "source_page": "https://unsplash.com/photos/1615971677499-5467cbab01c0",
+      "files": {
+        "1200x900": "assets/m/80f21981e5f4e7.webp",
+        "1920x800": "assets/m/bb6252b48eb72c.webp",
+        "720x900": "assets/m/437ce22ccfe698.webp",
+        "960x960": "assets/m/22e23c4169a815.webp",
+        "full": "assets/m/326f0114c62f65.webp"
+      }
+    },
+    {
+      "name": "living-17",
+      "alt": "Living room opening to an outdoor deck",
+      "services": [
+        "living-room",
+        "outdoor-utility"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1600585154084-4e5fe7c39198",
+      "source_page": "https://unsplash.com/photos/1600585154084-4e5fe7c39198",
+      "files": {
+        "1200x900": "assets/m/151161113aeba9.webp",
+        "1920x800": "assets/m/869d95aaf29ca1.webp",
+        "720x900": "assets/m/584405062396eb.webp",
+        "960x960": "assets/m/7d74016e000130.webp",
+        "full": "assets/m/aaeff6fc6b94a1.webp"
+      }
+    },
+    {
+      "name": "living-18",
+      "alt": "Soft neutral lounge with round mirrors",
+      "services": [
+        "interior-style"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1631679706909-1844bbd07221",
+      "source_page": "https://unsplash.com/photos/1631679706909-1844bbd07221",
+      "files": {
+        "1200x900": "assets/m/eeb74b7a44ed88.webp",
+        "1920x800": "assets/m/751adff28bca74.webp",
+        "720x900": "assets/m/c468737088be67.webp",
+        "960x960": "assets/m/fdccee1e1fd181.webp",
+        "full": "assets/m/4d5d73cbf4e2a5.webp"
+      }
+    },
+    {
+      "name": "tv-01",
+      "alt": "Low TV console with display shelves in a grey living room",
+      "services": [
+        "tv-unit"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1600121848594-d8644e57abab",
+      "source_page": "https://unsplash.com/photos/1600121848594-d8644e57abab",
+      "files": {
+        "1200x900": "assets/m/d856932e5f019d.webp",
+        "1920x800": "assets/m/72e0aef32ed3b3.webp",
+        "720x900": "assets/m/18c813fd7c309c.webp",
+        "960x960": "assets/m/f7e177fffe1f4e.webp",
+        "full": "assets/m/60d441dec7e0d0.webp"
+      }
+    },
+    {
+      "name": "tv-02",
+      "alt": "Built-in shelving around a living room media wall",
+      "services": [
+        "tv-unit",
+        "crockery-unit"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1598928506311-c55ded91a20c",
+      "source_page": "https://unsplash.com/photos/1598928506311-c55ded91a20c",
+      "files": {
+        "1200x900": "assets/m/87652fa83644cb.webp",
+        "1920x800": "assets/m/bfb2bcf155b807.webp",
+        "720x900": "assets/m/fa73887496830a.webp",
+        "960x960": "assets/m/5b6f974bd3458f.webp",
+        "full": "assets/m/dd8b783708ee07.webp"
+      }
+    },
+    {
+      "name": "tv-03",
+      "alt": "Floating wall shelves with a wall-mounted TV",
+      "services": [
+        "tv-unit"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1594026112284-02bb6f3352fe",
+      "source_page": "https://unsplash.com/photos/1594026112284-02bb6f3352fe",
+      "files": {
+        "1200x900": "assets/m/5fe54a20516c61.webp",
+        "1920x800": "assets/m/b9052f12058275.webp",
+        "720x900": "assets/m/39639278a3c41e.webp",
+        "960x960": "assets/m/81c43c184c2c38.webp",
+        "full": "assets/m/db0e3fc77b6a22.webp"
+      }
+    },
+    {
+      "name": "tv-04",
+      "alt": "Living and dining space with a slim media unit",
+      "services": [
+        "tv-unit",
+        "dining-room"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1593696140826-c58b021acf8b",
+      "source_page": "https://unsplash.com/photos/1593696140826-c58b021acf8b",
+      "files": {
+        "1200x900": "assets/m/68138662c46bd5.webp",
+        "1920x800": "assets/m/d9864a17dd01ef.webp",
+        "720x900": "assets/m/b142a7055fdc23.webp",
+        "960x960": "assets/m/deb07bc45122fe.webp",
+        "full": "assets/m/a37c315d2464de.webp"
+      }
+    },
+    {
+      "name": "crockery-01",
+      "alt": "Tall open shelf unit for display and storage",
+      "services": [
+        "crockery-unit"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1595428774223-ef52624120d2",
+      "source_page": "https://unsplash.com/photos/1595428774223-ef52624120d2",
+      "files": {
+        "1200x900": "assets/m/3380b715bb7291.webp",
+        "1920x800": "assets/m/7580a1bbba759e.webp",
+        "720x900": "assets/m/6d5d82eec032fe.webp",
+        "960x960": "assets/m/b4d3f948b5fa6b.webp",
+        "full": "assets/m/7ebb992ca8b2e0.webp"
+      }
+    },
+    {
+      "name": "crockery-02",
+      "alt": "Walnut sideboard beside a lounge chair",
+      "services": [
+        "crockery-unit"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1585128792020-803d29415281",
+      "source_page": "https://unsplash.com/photos/1585128792020-803d29415281",
+      "files": {
+        "1200x900": "assets/m/8ec3a11bc64ca5.webp",
+        "1920x800": "assets/m/4a8da499ac34a6.webp",
+        "720x900": "assets/m/fdc9a583986ebe.webp",
+        "960x960": "assets/m/8e53b2cf6a61f7.webp",
+        "full": "assets/m/885b8c1bc27010.webp"
+      }
+    },
+    {
+      "name": "crockery-03",
+      "alt": "Wooden console cabinet styled with decor",
+      "services": [
+        "crockery-unit"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1618220179428-22790b461013",
+      "source_page": "https://unsplash.com/photos/1618220179428-22790b461013",
+      "files": {
+        "1200x900": "assets/m/40a9d246394a1a.webp",
+        "1920x800": "assets/m/8fe99a564595b0.webp",
+        "720x900": "assets/m/c1fe945ba38e59.webp",
+        "960x960": "assets/m/9a652454f13267.webp",
+        "full": "assets/m/999f942adb6682.webp"
+      }
+    },
+    {
+      "name": "crockery-04",
+      "alt": "Console unit with a round mirror and plants",
+      "services": [
+        "crockery-unit",
+        "indoor-space-planning"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1616046229478-9901c5536a45",
+      "source_page": "https://unsplash.com/photos/1616046229478-9901c5536a45",
+      "files": {
+        "1200x900": "assets/m/25dbba98daedc8.webp",
+        "1920x800": "assets/m/e8b87a9d5354fd.webp",
+        "720x900": "assets/m/336916aed5a955.webp",
+        "960x960": "assets/m/0d75f4e9522c49.webp",
+        "full": "assets/m/8599c51be3f1c2.webp"
+      }
+    },
+    {
+      "name": "kitchen-01",
+      "alt": "White modular kitchen with marble counters",
+      "services": [
+        "modular-kitchen"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1556911220-bff31c812dba",
+      "source_page": "https://unsplash.com/photos/1556911220-bff31c812dba",
+      "files": {
+        "1200x1600": "assets/m/ac8a2ca62040c9.webp",
+        "1200x900": "assets/m/70f656937016f5.webp",
+        "1920x1080": "assets/m/10d42b042fa2bd.webp",
+        "1920x800": "assets/m/007cc919f81a35.webp",
+        "720x900": "assets/m/5c1b2da907e1ff.webp",
+        "750x1334": "assets/m/d726015e0f9d00.webp",
+        "960x960": "assets/m/39a2f4fd809c48.webp",
+        "full": "assets/m/660f6e3a3854d7.webp"
+      }
+    },
+    {
+      "name": "kitchen-02",
+      "alt": "Grey L-shaped modular kitchen with open shelves",
+      "services": [
+        "modular-kitchen"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1600489000022-c2086d79f9d4",
+      "source_page": "https://unsplash.com/photos/1600489000022-c2086d79f9d4",
+      "files": {
+        "1200x900": "assets/m/bfb6ecc1a5bcae.webp",
+        "1920x800": "assets/m/819272567ddfad.webp",
+        "720x900": "assets/m/76fe41b9852f2d.webp",
+        "960x960": "assets/m/1c980468ff65d1.webp",
+        "full": "assets/m/eccef6e48fcc5f.webp"
+      }
+    },
+    {
+      "name": "kitchen-03",
+      "alt": "Kitchen island with bar stools and pendant lights",
+      "services": [
+        "modular-kitchen"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1600585152220-90363fe7e115",
+      "source_page": "https://unsplash.com/photos/1600585152220-90363fe7e115",
+      "files": {
+        "1200x1600": "assets/m/4c19c65e20d201.webp",
+        "1200x900": "assets/m/1ee25289a74c96.webp",
+        "1920x1080": "assets/m/7257297d070988.webp",
+        "1920x800": "assets/m/8272fca53a3c54.webp",
+        "720x900": "assets/m/637e92b1832bb3.webp",
+        "750x1334": "assets/m/5c46de52977d03.webp",
+        "960x960": "assets/m/56ef1379ddb9d6.webp",
+        "full": "assets/m/f1495c118843b0.webp"
+      }
+    },
+    {
+      "name": "kitchen-04",
+      "alt": "Kitchen with a garden window and stone counters",
+      "services": [
+        "modular-kitchen"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1617228069096-4638a7ffc906",
+      "source_page": "https://unsplash.com/photos/1617228069096-4638a7ffc906",
+      "files": {
+        "1200x900": "assets/m/ddadc3e178b634.webp",
+        "1920x800": "assets/m/b7c0a7392ec16d.webp",
+        "720x900": "assets/m/efc57c2bd64cd4.webp",
+        "960x960": "assets/m/ee5a72736cf599.webp",
+        "full": "assets/m/794eb9259a11ca.webp"
+      }
+    },
+    {
+      "name": "kitchen-05",
+      "alt": "Bright kitchen with glass-front wall cabinets",
+      "services": [
+        "modular-kitchen"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1556912173-3bb406ef7e77",
+      "source_page": "https://unsplash.com/photos/1556912173-3bb406ef7e77",
+      "files": {
+        "1200x900": "assets/m/421e9fd2947e74.webp",
+        "1920x800": "assets/m/ff51062e43f4f8.webp",
+        "720x900": "assets/m/67352c38f629c3.webp",
+        "960x960": "assets/m/e237bbf3833759.webp",
+        "full": "assets/m/a9c9293467992b.webp"
+      }
+    },
+    {
+      "name": "kitchen-06",
+      "alt": "Matte black modular kitchen with mosaic backsplash",
+      "services": [
+        "modular-kitchen"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1564540586988-aa4e53c3d799",
+      "source_page": "https://unsplash.com/photos/1564540586988-aa4e53c3d799",
+      "files": {
+        "1200x900": "assets/m/143b9afb776cd3.webp",
+        "1920x800": "assets/m/2df7f0088edb71.webp",
+        "720x900": "assets/m/c52b0357caaa35.webp",
+        "960x960": "assets/m/0f9e56dee1c1e4.webp",
+        "full": "assets/m/570c7a9231ab2b.webp"
+      }
+    },
+    {
+      "name": "kitchen-07",
+      "alt": "Sage green kitchen cabinets with built-in oven",
+      "services": [
+        "modular-kitchen"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1586208958839-06c17cacdf08",
+      "source_page": "https://unsplash.com/photos/1586208958839-06c17cacdf08",
+      "files": {
+        "1200x900": "assets/m/04f2dae6ef7ca6.webp",
+        "1920x800": "assets/m/d01afe5d8598b6.webp",
+        "720x900": "assets/m/8e2507709e6758.webp",
+        "960x960": "assets/m/84cc50c5e12c1e.webp",
+        "full": "assets/m/5ed0996fd2523e.webp"
+      }
+    },
+    {
+      "name": "kitchen-08",
+      "alt": "Handleless white kitchen with warm timber",
+      "services": [
+        "modular-kitchen"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1600607686527-6fb886090705",
+      "source_page": "https://unsplash.com/photos/1600607686527-6fb886090705",
+      "files": {
+        "1200x900": "assets/m/b22052fc9e358d.webp",
+        "1920x800": "assets/m/e38535094c3ec8.webp",
+        "720x900": "assets/m/0f87424a21faaf.webp",
+        "960x960": "assets/m/20ae0f8537731e.webp",
+        "full": "assets/m/813e07cdc9e669.webp"
+      }
+    },
+    {
+      "name": "kitchen-09",
+      "alt": "White kitchen with pendant lights and a breakfast counter",
+      "services": [
+        "modular-kitchen"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1484154218962-a197022b5858",
+      "source_page": "https://unsplash.com/photos/1484154218962-a197022b5858",
+      "files": {
+        "1200x900": "assets/m/bbc29e5b95519d.webp",
+        "1920x800": "assets/m/ade428114b5e1a.webp",
+        "720x900": "assets/m/4093ac3fe9fe53.webp",
+        "960x960": "assets/m/5871fb7ff298c2.webp",
+        "full": "assets/m/59008dfcdb02ba.webp"
+      }
+    },
+    {
+      "name": "kitchen-10",
+      "alt": "Kitchen island with white cabinetry",
+      "services": [
+        "modular-kitchen"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1507089947368-19c1da9775ae",
+      "source_page": "https://unsplash.com/photos/1507089947368-19c1da9775ae",
+      "files": {
+        "1200x900": "assets/m/908d79c555d756.webp",
+        "1920x800": "assets/m/9955334611cfc0.webp",
+        "720x900": "assets/m/57a6fb726c68d5.webp",
+        "960x960": "assets/m/eaa7ccf8ac898c.webp",
+        "full": "assets/m/008b220be629ca.webp"
+      }
+    },
+    {
+      "name": "dining-01",
+      "alt": "Dining table with green chairs and a round mirror",
+      "services": [
+        "dining-room"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1617806118233-18e1de247200",
+      "source_page": "https://unsplash.com/photos/1617806118233-18e1de247200",
+      "files": {
+        "1200x900": "assets/m/0726428cbf9939.webp",
+        "1920x800": "assets/m/258f6165ab4d41.webp",
+        "720x900": "assets/m/d31fcf9694fb47.webp",
+        "960x960": "assets/m/e419b41079f27f.webp",
+        "full": "assets/m/c1905ce2b32be2.webp"
+      }
+    },
+    {
+      "name": "dining-02",
+      "alt": "Dining table under a statement pendant light",
+      "services": [
+        "dining-room",
+        "lights-works"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1604578762246-41134e37f9cc",
+      "source_page": "https://unsplash.com/photos/1604578762246-41134e37f9cc",
+      "files": {
+        "1200x900": "assets/m/25ddf56d3f6f14.webp",
+        "1920x800": "assets/m/58bf79cc037320.webp",
+        "720x900": "assets/m/59bcd831ef1277.webp",
+        "960x960": "assets/m/a54fdad9f55cbd.webp",
+        "full": "assets/m/39faabbe44c132.webp"
+      }
+    },
+    {
+      "name": "dining-03",
+      "alt": "Minimal dining nook with pendant lighting",
+      "services": [
+        "dining-room"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1544457070-4cd773b4d71e",
+      "source_page": "https://unsplash.com/photos/1544457070-4cd773b4d71e",
+      "files": {
+        "1200x900": "assets/m/34675c1a9d99c7.webp",
+        "1920x800": "assets/m/26b2a1b8bea94a.webp",
+        "720x900": "assets/m/b76e73fe68fc81.webp",
+        "960x960": "assets/m/443505e6f4ba6d.webp",
+        "full": "assets/m/c7ca69088d88a8.webp"
+      }
+    },
+    {
+      "name": "dining-04",
+      "alt": "Dining area next to a light timber kitchen",
+      "services": [
+        "dining-room",
+        "modular-kitchen"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1609347744403-2306e8a9ae27",
+      "source_page": "https://unsplash.com/photos/1609347744403-2306e8a9ae27",
+      "files": {
+        "1200x900": "assets/m/0e16b143aab624.webp",
+        "1920x800": "assets/m/69da93d44552f6.webp",
+        "720x900": "assets/m/e5b227f21d35d9.webp",
+        "960x960": "assets/m/77b2474e340c17.webp",
+        "full": "assets/m/121e92975c4351.webp"
+      }
+    },
+    {
+      "name": "dining-05",
+      "alt": "Open dining and living area with wooden floors",
+      "services": [
+        "dining-room",
+        "flooring-designs"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0",
+      "source_page": "https://unsplash.com/photos/1560185007-cde436f6a4d0",
+      "files": {
+        "1200x900": "assets/m/e575e789eb393d.webp",
+        "1920x800": "assets/m/dd3e029f22b097.webp",
+        "720x900": "assets/m/7830baf5662d92.webp",
+        "960x960": "assets/m/7b33b07f77ca9d.webp",
+        "full": "assets/m/7509e34aa68f79.webp"
+      }
+    },
+    {
+      "name": "bedroom-01",
+      "alt": "Bedroom with upholstered headboard and soft lighting",
+      "services": [
+        "bedroom"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1616594039964-ae9021a400a0",
+      "source_page": "https://unsplash.com/photos/1616594039964-ae9021a400a0",
+      "files": {
+        "1200x900": "assets/m/d74ff97a31cf5c.webp",
+        "1920x800": "assets/m/f49797666dd1d2.webp",
+        "720x900": "assets/m/8d655e96ee830b.webp",
+        "960x960": "assets/m/6b5ba42f92e2b0.webp",
+        "full": "assets/m/3b45751d6aba9f.webp"
+      }
+    },
+    {
+      "name": "bedroom-02",
+      "alt": "Warm wood-panelled bedroom with cove lighting",
+      "services": [
+        "bedroom",
+        "false-ceiling"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1611892440504-42a792e24d32",
+      "source_page": "https://unsplash.com/photos/1611892440504-42a792e24d32",
+      "files": {
+        "1200x1600": "assets/m/7d359ca9d81f59.webp",
+        "1200x900": "assets/m/eebe904e338ad9.webp",
+        "1920x1080": "assets/m/fd3f22044ccb2e.webp",
+        "1920x800": "assets/m/58f1045ae27b53.webp",
+        "720x900": "assets/m/78663801551cf2.webp",
+        "750x1334": "assets/m/5e35a88976575c.webp",
+        "960x960": "assets/m/9f554321b738ae.webp",
+        "full": "assets/m/4d6aeccdfa5b24.webp"
+      }
+    },
+    {
+      "name": "bedroom-03",
+      "alt": "Bedroom with linen bedding and a wooden platform",
+      "services": [
+        "bedroom"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1617325247661-675ab4b64ae2",
+      "source_page": "https://unsplash.com/photos/1617325247661-675ab4b64ae2",
+      "files": {
+        "1200x900": "assets/m/4c419c95107b35.webp",
+        "1920x800": "assets/m/95c69a2a5e91ac.webp",
+        "720x900": "assets/m/93917ca3677727.webp",
+        "960x960": "assets/m/16fa921c6504ee.webp",
+        "full": "assets/m/cef22ec4a6c736.webp"
+      }
+    },
+    {
+      "name": "bedroom-04",
+      "alt": "Bedroom with a dark accent wall and pendant lights",
+      "services": [
+        "bedroom",
+        "interior-style"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1615874959474-d609969a20ed",
+      "source_page": "https://unsplash.com/photos/1615874959474-d609969a20ed",
+      "files": {
+        "1200x900": "assets/m/14b3066fc41f78.webp",
+        "1920x800": "assets/m/c3c895a69211d1.webp",
+        "720x900": "assets/m/cf642e8cf75250.webp",
+        "960x960": "assets/m/236422c91d520d.webp",
+        "full": "assets/m/ad23f67d94263c.webp"
+      }
+    },
+    {
+      "name": "bedroom-05",
+      "alt": "Calm bedroom with white bedding and timber floor",
+      "services": [
+        "bedroom"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85",
+      "source_page": "https://unsplash.com/photos/1505693416388-ac5ce068fe85",
+      "files": {
+        "1200x900": "assets/m/8bb4fb82df62ca.webp",
+        "1920x800": "assets/m/f7cddacce3b33e.webp",
+        "720x900": "assets/m/adf269a91204e8.webp",
+        "960x960": "assets/m/358ee54d0380a8.webp",
+        "full": "assets/m/4bc7b98d7fa5a6.webp"
+      }
+    },
+    {
+      "name": "bedroom-06",
+      "alt": "Bedroom with a black textured feature wall",
+      "services": [
+        "bedroom",
+        "wall-designs",
+        "wallpaper-design"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1617104678098-de229db51175",
+      "source_page": "https://unsplash.com/photos/1617104678098-de229db51175",
+      "files": {
+        "1200x900": "assets/m/208ed15c6e7218.webp",
+        "1920x800": "assets/m/5f99c400b03009.webp",
+        "720x900": "assets/m/0a91f26e841df9.webp",
+        "960x960": "assets/m/6c6bc90ee1002d.webp",
+        "full": "assets/m/b4e0d355c864e9.webp"
+      }
+    },
+    {
+      "name": "bedroom-07",
+      "alt": "Bedroom with a powder-blue painted wall",
+      "services": [
+        "home-painting",
+        "bedroom"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1618221118493-9cfa1a1c00da",
+      "source_page": "https://unsplash.com/photos/1618221118493-9cfa1a1c00da",
+      "files": {
+        "1200x900": "assets/m/a6c42063dba064.webp",
+        "1920x800": "assets/m/7d0462b90f6957.webp",
+        "720x900": "assets/m/6f9f86a968fcf8.webp",
+        "960x960": "assets/m/53ffeea436e625.webp",
+        "full": "assets/m/a41215284096ce.webp"
+      }
+    },
+    {
+      "name": "bedroom-08",
+      "alt": "Classic bedroom with a tufted sofa and drapes",
+      "services": [
+        "bedroom",
+        "interior-style"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1590490360182-c33d57733427",
+      "source_page": "https://unsplash.com/photos/1590490360182-c33d57733427",
+      "files": {
+        "1200x900": "assets/m/1a647c6a188f13.webp",
+        "1920x800": "assets/m/b861632c44d2ec.webp",
+        "720x900": "assets/m/9b35c7946491fc.webp",
+        "960x960": "assets/m/c357ee9d805c0a.webp",
+        "full": "assets/m/4294cf5279b97c.webp"
+      }
+    },
+    {
+      "name": "bedroom-09",
+      "alt": "Bedroom with terracotta bedding and grey walls",
+      "services": [
+        "bedroom"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1616627561839-074385245ff6",
+      "source_page": "https://unsplash.com/photos/1616627561839-074385245ff6",
+      "files": {
+        "1200x900": "assets/m/44c0970b9e01f0.webp",
+        "1920x800": "assets/m/3e0a19d1255d44.webp",
+        "720x900": "assets/m/83e1984c3d7b0a.webp",
+        "960x960": "assets/m/22a374abd603bf.webp",
+        "full": "assets/m/64ff132db3acbc.webp"
+      }
+    },
+    {
+      "name": "bedroom-10",
+      "alt": "Hotel-style bedroom with a padded headboard",
+      "services": [
+        "bedroom"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304",
+      "source_page": "https://unsplash.com/photos/1631049307264-da0ec9d70304",
+      "files": {
+        "1200x900": "assets/m/b60fbe9871a64a.webp",
+        "1920x800": "assets/m/053129e09878c8.webp",
+        "720x900": "assets/m/7bd3c9972a0098.webp",
+        "960x960": "assets/m/6097ebb13db295.webp",
+        "full": "assets/m/bd62f22ba9bdb1.webp"
+      }
+    },
+    {
+      "name": "wardrobe-01",
+      "alt": "Walk-in wardrobe with lit shelves and hanging space",
+      "services": [
+        "wardrobes-and-loft"
+      ],
+      "source": "Pexels",
+      "source_url": "https://images.pexels.com/photos/6585750/pexels-photo-6585750.jpeg",
+      "source_page": "https://www.pexels.com/photo/6585750/",
+      "files": {
+        "1200x900": "assets/m/9bb566529a0c6d.webp",
+        "1920x800": "assets/m/79424b1aa0dec3.webp",
+        "720x900": "assets/m/63754ee1d81820.webp",
+        "960x960": "assets/m/615711db52d64a.webp",
+        "full": "assets/m/6670bc6ba31933.webp"
+      }
+    },
+    {
+      "name": "wardrobe-02",
+      "alt": "Wardrobe interior with wooden shelves",
+      "services": [
+        "wardrobes-and-loft"
+      ],
+      "source": "Pexels",
+      "source_url": "https://images.pexels.com/photos/6585617/pexels-photo-6585617.jpeg",
+      "source_page": "https://www.pexels.com/photo/6585617/",
+      "files": {
+        "1200x900": "assets/m/3547581a9224dc.webp",
+        "1920x800": "assets/m/f1107b813019b7.webp",
+        "720x900": "assets/m/85bc26478adbd7.webp",
+        "960x960": "assets/m/1ce455500e516a.webp",
+        "full": "assets/m/b9ed83bb354638.webp"
+      }
+    },
+    {
+      "name": "wardrobe-03",
+      "alt": "Modern wardrobe with timber shelves and drawers",
+      "services": [
+        "wardrobes-and-loft"
+      ],
+      "source": "Pexels",
+      "source_url": "https://images.pexels.com/photos/7045314/pexels-photo-7045314.jpeg",
+      "source_page": "https://www.pexels.com/photo/7045314/",
+      "files": {
+        "1200x900": "assets/m/2e028542694516.webp",
+        "1920x800": "assets/m/f6efea314625a1.webp",
+        "720x900": "assets/m/70227838dc2892.webp",
+        "960x960": "assets/m/1fd9be8342e2a5.webp",
+        "full": "assets/m/c4ee5d19d150ab.webp"
+      }
+    },
+    {
+      "name": "wardrobe-04",
+      "alt": "White wardrobe with open shelving",
+      "services": [
+        "wardrobes-and-loft"
+      ],
+      "source": "Pexels",
+      "source_url": "https://images.pexels.com/photos/6782348/pexels-photo-6782348.jpeg",
+      "source_page": "https://www.pexels.com/photo/6782348/",
+      "files": {
+        "1200x900": "assets/m/69819b8f61e7f8.webp",
+        "1920x800": "assets/m/4eace20d0aa6f7.webp",
+        "720x900": "assets/m/d1658d27ab1b89.webp",
+        "960x960": "assets/m/84456441c285c9.webp",
+        "full": "assets/m/3bc78d77d46599.webp"
+      }
+    },
+    {
+      "name": "wardrobe-05",
+      "alt": "Dark wardrobe with lit open storage",
+      "services": [
+        "wardrobes-and-loft"
+      ],
+      "source": "Pexels",
+      "source_url": "https://images.pexels.com/photos/6580395/pexels-photo-6580395.jpeg",
+      "source_page": "https://www.pexels.com/photo/6580395/",
+      "files": {
+        "1200x900": "assets/m/5659f6fff575b4.webp",
+        "1920x800": "assets/m/4780ae891d0641.webp",
+        "720x900": "assets/m/cfba170c6c5e3f.webp",
+        "960x960": "assets/m/848a0812ce44d3.webp",
+        "full": "assets/m/ab59ed463833e0.webp"
+      }
+    },
+    {
+      "name": "wardrobe-06",
+      "alt": "White walk-in closet with tall storage",
+      "services": [
+        "wardrobes-and-loft"
+      ],
+      "source": "Pexels",
+      "source_url": "https://images.pexels.com/photos/5008418/pexels-photo-5008418.jpeg",
+      "source_page": "https://www.pexels.com/photo/5008418/",
+      "files": {
+        "1200x900": "assets/m/43d7e6a8f6ad89.webp",
+        "1920x800": "assets/m/66772cebeb6f7e.webp",
+        "720x900": "assets/m/aa8b7640a50997.webp",
+        "960x960": "assets/m/056635952514af.webp",
+        "full": "assets/m/344d14224c7a8d.webp"
+      }
+    },
+    {
+      "name": "bath-01",
+      "alt": "Bathroom with walk-in shower and wall-hung vanity",
+      "services": [
+        "bathroom"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14",
+      "source_page": "https://unsplash.com/photos/1552321554-5fefe8c9ef14",
+      "files": {
+        "1200x900": "assets/m/c44e57e4ddc535.webp",
+        "1920x800": "assets/m/766adfd08a263f.webp",
+        "720x900": "assets/m/74afd9b0b1c8da.webp",
+        "960x960": "assets/m/ee1fd22f2ae056.webp",
+        "full": "assets/m/77f93450f02328.webp"
+      }
+    },
+    {
+      "name": "bath-02",
+      "alt": "Marble bathroom with twin basins and round mirrors",
+      "services": [
+        "bathroom"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1564540583246-934409427776",
+      "source_page": "https://unsplash.com/photos/1564540583246-934409427776",
+      "files": {
+        "1200x900": "assets/m/02d82eaf0e3b76.webp",
+        "1920x800": "assets/m/3c1525b650955d.webp",
+        "720x900": "assets/m/f19e5fb9d297af.webp",
+        "960x960": "assets/m/9710b83fecd911.webp",
+        "full": "assets/m/cad2e147ada6a9.webp"
+      }
+    },
+    {
+      "name": "bath-03",
+      "alt": "Bright bathroom with a freestanding tub",
+      "services": [
+        "bathroom"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1620626011761-996317b8d101",
+      "source_page": "https://unsplash.com/photos/1620626011761-996317b8d101",
+      "files": {
+        "1200x900": "assets/m/d1fdbc04164066.webp",
+        "1920x800": "assets/m/9b2dd7248ffb3c.webp",
+        "720x900": "assets/m/c31da1bf75a92a.webp",
+        "960x960": "assets/m/fb967f1b3ea919.webp",
+        "full": "assets/m/b33b2a4eb4028b.webp"
+      }
+    },
+    {
+      "name": "bath-04",
+      "alt": "Grey bathroom with a skylight and bathtub",
+      "services": [
+        "bathroom"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1600566752355-35792bedcfea",
+      "source_page": "https://unsplash.com/photos/1600566752355-35792bedcfea",
+      "files": {
+        "1200x900": "assets/m/1536ad0be9045b.webp",
+        "1920x800": "assets/m/919fa120673377.webp",
+        "720x900": "assets/m/abb0579242f529.webp",
+        "960x960": "assets/m/0eb5b286c7baf1.webp",
+        "full": "assets/m/5e82a977998155.webp"
+      }
+    },
+    {
+      "name": "bath-05",
+      "alt": "Timber vanity with stone basins",
+      "services": [
+        "bathroom"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1595514535415-dae8580c416c",
+      "source_page": "https://unsplash.com/photos/1595514535415-dae8580c416c",
+      "files": {
+        "1200x900": "assets/m/0ca319d3b954df.webp",
+        "1920x800": "assets/m/e2b0be91368762.webp",
+        "720x900": "assets/m/be8417df4e4872.webp",
+        "960x960": "assets/m/30572fc889a4bd.webp",
+        "full": "assets/m/1c5601d49e2fc2.webp"
+      }
+    },
+    {
+      "name": "bath-06",
+      "alt": "Dark bathroom with a backlit mirror",
+      "services": [
+        "bathroom"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1604709177225-055f99402ea3",
+      "source_page": "https://unsplash.com/photos/1604709177225-055f99402ea3",
+      "files": {
+        "1200x900": "assets/m/a285e2981b7192.webp",
+        "1920x800": "assets/m/46f969e4efcc66.webp",
+        "720x900": "assets/m/49133c934ffb95.webp",
+        "960x960": "assets/m/7e97e4aca5fbe1.webp",
+        "full": "assets/m/a3385651b4d3a0.webp"
+      }
+    },
+    {
+      "name": "pooja-01",
+      "alt": "Decorated home pooja setup with brass lamps",
+      "services": [
+        "pooja-unit"
+      ],
+      "source": "Pexels",
+      "source_url": "https://images.pexels.com/photos/34056580/pexels-photo-34056580.jpeg",
+      "source_page": "https://www.pexels.com/photo/34056580/",
+      "files": {
+        "1200x900": "assets/m/2d1e67c48f963f.webp",
+        "1920x800": "assets/m/dec72608987723.webp",
+        "720x900": "assets/m/32e8dbfcb96f2a.webp",
+        "960x960": "assets/m/ff0fb7c33c5345.webp",
+        "full": "assets/m/e2ad7c8e30f4d3.webp"
+      }
+    },
+    {
+      "name": "pooja-02",
+      "alt": "Brass oil lamp on a pooja shelf",
+      "services": [
+        "pooja-unit"
+      ],
+      "source": "Pexels",
+      "source_url": "https://images.pexels.com/photos/9743110/pexels-photo-9743110.jpeg",
+      "source_page": "https://www.pexels.com/photo/9743110/",
+      "files": {
+        "1200x900": "assets/m/7553535cdac66b.webp",
+        "1920x800": "assets/m/33a08c05b14870.webp",
+        "720x900": "assets/m/13e050a05cc52b.webp",
+        "960x960": "assets/m/ca16fc62253247.webp",
+        "full": "assets/m/590cbac8fe5928.webp"
+      }
+    },
+    {
+      "name": "pooja-03",
+      "alt": "Row of traditional brass lamps",
+      "services": [
+        "pooja-unit"
+      ],
+      "source": "Pexels",
+      "source_url": "https://images.pexels.com/photos/34899896/pexels-photo-34899896.jpeg",
+      "source_page": "https://www.pexels.com/photo/34899896/",
+      "files": {
+        "1200x900": "assets/m/a6273371af30f0.webp",
+        "1920x800": "assets/m/e65a86096fa38d.webp",
+        "720x900": "assets/m/7788a5be51d61b.webp",
+        "960x960": "assets/m/877b08a8c6fade.webp",
+        "full": "assets/m/e3b41717f04294.webp"
+      }
+    },
+    {
+      "name": "pooja-04",
+      "alt": "Lit diya on a festive pooja tray",
+      "services": [
+        "pooja-unit"
+      ],
+      "source": "Pexels",
+      "source_url": "https://images.pexels.com/photos/6315702/pexels-photo-6315702.jpeg",
+      "source_page": "https://www.pexels.com/photo/6315702/",
+      "files": {
+        "1200x900": "assets/m/93aef329d704e8.webp",
+        "1920x800": "assets/m/34b3deb75335ef.webp",
+        "720x900": "assets/m/187e63472536aa.webp",
+        "960x960": "assets/m/0dbbfd81679c77.webp",
+        "full": "assets/m/95fe7ed0a5fe58.webp"
+      }
+    },
+    {
+      "name": "paint-01",
+      "alt": "Paint roller applying a fresh coat to a wall",
+      "services": [
+        "home-painting"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1562259949-e8e7689d7828",
+      "source_page": "https://unsplash.com/photos/1562259949-e8e7689d7828",
+      "files": {
+        "1200x900": "assets/m/3cb9e96ef50168.webp",
+        "1920x800": "assets/m/c5f4715e3c8841.webp",
+        "720x900": "assets/m/c5c91a1501bf33.webp",
+        "960x960": "assets/m/0366a2e0e10306.webp",
+        "full": "assets/m/a2652f3775f819.webp"
+      }
+    },
+    {
+      "name": "floor-01",
+      "alt": "Empty room with new laminate flooring",
+      "services": [
+        "flooring-designs"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1630699144339-420f59b4747b",
+      "source_page": "https://unsplash.com/photos/1630699144339-420f59b4747b",
+      "files": {
+        "1200x900": "assets/m/dde5f4c8338eb2.webp",
+        "1920x800": "assets/m/6a778f7d1822de.webp",
+        "720x900": "assets/m/6ea2830fc89101.webp",
+        "960x960": "assets/m/ef2f73f1c5f96d.webp",
+        "full": "assets/m/6fcfac5f9bbfcd.webp"
+      }
+    },
+    {
+      "name": "floor-02",
+      "alt": "Finished room with wood-look flooring and white walls",
+      "services": [
+        "flooring-designs",
+        "home-painting"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1630699144867-37acec97df5a",
+      "source_page": "https://unsplash.com/photos/1630699144867-37acec97df5a",
+      "files": {
+        "1200x900": "assets/m/f48a3c3f26afcc.webp",
+        "1920x800": "assets/m/02b20a9578a7be.webp",
+        "720x900": "assets/m/170e37fd78e620.webp",
+        "960x960": "assets/m/9cc5559c084abf.webp",
+        "full": "assets/m/2895e3236c63cc.webp"
+      }
+    },
+    {
+      "name": "floor-03",
+      "alt": "Patterned rug over a polished floor",
+      "services": [
+        "flooring-designs"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1600166898405-da9535204843",
+      "source_page": "https://unsplash.com/photos/1600166898405-da9535204843",
+      "files": {
+        "1200x900": "assets/m/2c297a0d6cd339.webp",
+        "1920x800": "assets/m/b3581ea3ff24a9.webp",
+        "720x900": "assets/m/62b6314a63da73.webp",
+        "960x960": "assets/m/485b6aaf88bb99.webp",
+        "full": "assets/m/369d8bfa0efe00.webp"
+      }
+    },
+    {
+      "name": "wall-01",
+      "alt": "Wall panelling with a chandelier in a white room",
+      "services": [
+        "wall-designs",
+        "wallpaper-design",
+        "lights-works"
+      ],
+      "source": "Pexels",
+      "source_url": "https://images.pexels.com/photos/7168016/pexels-photo-7168016.jpeg",
+      "source_page": "https://www.pexels.com/photo/7168016/",
+      "files": {
+        "1200x900": "assets/m/dfb8f178298d1a.webp",
+        "1920x800": "assets/m/de71663677ca5f.webp",
+        "720x900": "assets/m/7588d504e7b3c6.webp",
+        "960x960": "assets/m/9f03099c88aca8.webp",
+        "full": "assets/m/fdd33580c40f5d.webp"
+      }
+    },
+    {
+      "name": "wall-02",
+      "alt": "White brick wall with framed botanical prints",
+      "services": [
+        "wall-designs",
+        "wallpaper-design"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1513161455079-7dc1de15ef3e",
+      "source_page": "https://unsplash.com/photos/1513161455079-7dc1de15ef3e",
+      "files": {
+        "1200x900": "assets/m/dd891ce70ce992.webp",
+        "1920x800": "assets/m/1d03e9f192faa8.webp",
+        "720x900": "assets/m/c991ca330801c0.webp",
+        "960x960": "assets/m/5eeb4046cd9ea5.webp",
+        "full": "assets/m/b6a68dc0c7f644.webp"
+      }
+    },
+    {
+      "name": "wall-03",
+      "alt": "Wall shelf styled with plants and decor",
+      "services": [
+        "wall-designs"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1534349762230-e0cadf78f5da",
+      "source_page": "https://unsplash.com/photos/1534349762230-e0cadf78f5da",
+      "files": {
+        "1200x900": "assets/m/af0dc01762fbb3.webp",
+        "1920x800": "assets/m/f5f304ddb2a76b.webp",
+        "720x900": "assets/m/c5eefcac6bbc2e.webp",
+        "960x960": "assets/m/8b4fd5ce486bd9.webp",
+        "full": "assets/m/b9f375cadcd1b9.webp"
+      }
+    },
+    {
+      "name": "plan-01",
+      "alt": "Designer drafting a floor plan",
+      "services": [
+        "indoor-space-planning"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1503387762-592deb58ef4e",
+      "source_page": "https://unsplash.com/photos/1503387762-592deb58ef4e",
+      "files": {
+        "1200x900": "assets/m/c84b17418dac60.webp",
+        "1920x800": "assets/m/c615b4c3513fd8.webp",
+        "720x900": "assets/m/429554c5ec4aa7.webp",
+        "960x960": "assets/m/5233360279fc62.webp",
+        "full": "assets/m/60164502767b2d.webp"
+      }
+    },
+    {
+      "name": "plan-02",
+      "alt": "Entry hallway with a slim console",
+      "services": [
+        "indoor-space-planning"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1581858726788-75bc0f6a952d",
+      "source_page": "https://unsplash.com/photos/1581858726788-75bc0f6a952d",
+      "files": {
+        "1200x900": "assets/m/b43fe135a41cfb.webp",
+        "1920x800": "assets/m/3502d60d52a243.webp",
+        "720x900": "assets/m/b3a29b68edcc35.webp",
+        "960x960": "assets/m/c763978663ddda.webp",
+        "full": "assets/m/1b3eaeb71d7cd5.webp"
+      }
+    },
+    {
+      "name": "plan-03",
+      "alt": "Home office corner with a green wall",
+      "services": [
+        "indoor-space-planning",
+        "interior-style"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1600494603989-9650cf6ddd3d",
+      "source_page": "https://unsplash.com/photos/1600494603989-9650cf6ddd3d",
+      "files": {
+        "1200x900": "assets/m/15d1640d92b27b.webp",
+        "1920x800": "assets/m/10e18efe512814.webp",
+        "720x900": "assets/m/d126019638a258.webp",
+        "960x960": "assets/m/a23f3432ce740c.webp",
+        "full": "assets/m/95c02b8345b8fe.webp"
+      }
+    },
+    {
+      "name": "plan-04",
+      "alt": "Floating timber staircase in a bright home",
+      "services": [
+        "indoor-space-planning"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6",
+      "source_page": "https://unsplash.com/photos/1502005229762-cf1b2da7c5d6",
+      "files": {
+        "1200x900": "assets/m/db2de94bd5d963.webp",
+        "1920x800": "assets/m/af162cab4e8107.webp",
+        "720x900": "assets/m/b9e18ac732f0a3.webp",
+        "960x960": "assets/m/abaa51e4c76615.webp",
+        "full": "assets/m/3a4ec314c2c3da.webp"
+      }
+    },
+    {
+      "name": "outdoor-01",
+      "alt": "Balcony with seating and hanging planters",
+      "services": [
+        "outdoor-utility"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1616593969747-4797dc75033e",
+      "source_page": "https://unsplash.com/photos/1616593969747-4797dc75033e",
+      "files": {
+        "1200x900": "assets/m/8c6274b7e6ac9f.webp",
+        "1920x800": "assets/m/690e54f8f3b0f2.webp",
+        "720x900": "assets/m/4c7b8fd3218928.webp",
+        "960x960": "assets/m/4f12e7e05283da.webp",
+        "full": "assets/m/2cc911389204ac.webp"
+      }
+    },
+    {
+      "name": "outdoor-02",
+      "alt": "Indoor-outdoor living area beside a pool",
+      "services": [
+        "outdoor-utility"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1600566753151-384129cf4e3e",
+      "source_page": "https://unsplash.com/photos/1600566753151-384129cf4e3e",
+      "files": {
+        "1200x900": "assets/m/f2846c246a2539.webp",
+        "1920x800": "assets/m/2abc69d314ff36.webp",
+        "720x900": "assets/m/deb5b0707b8fc6.webp",
+        "960x960": "assets/m/c6567fb1daf653.webp",
+        "full": "assets/m/7da9f7aebffe48.webp"
+      }
+    },
+    {
+      "name": "outdoor-03",
+      "alt": "Covered patio with dining and lounge areas",
+      "services": [
+        "outdoor-utility"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1604014237800-1c9102c219da",
+      "source_page": "https://unsplash.com/photos/1604014237800-1c9102c219da",
+      "files": {
+        "1200x900": "assets/m/735d515575a3ce.webp",
+        "1920x800": "assets/m/76d756a318d773.webp",
+        "720x900": "assets/m/8ce58f264f78c0.webp",
+        "960x960": "assets/m/2c5b90671e6850.webp",
+        "full": "assets/m/1b10fde9cfaf4a.webp"
+      }
+    },
+    {
+      "name": "ext-01",
+      "alt": "Modern home exterior at dusk",
+      "services": [
+        "glazing-cladding"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+      "source_page": "https://unsplash.com/photos/1600585154340-be6161a56a0c",
+      "files": {
+        "1200x900": "assets/m/048c326bfcc0a7.webp",
+        "1920x800": "assets/m/28bdbed66fd7a6.webp",
+        "720x900": "assets/m/a6478dddc4a1e7.webp",
+        "960x960": "assets/m/0bc04661de2d06.webp",
+        "full": "assets/m/fade9ca6ed30a2.webp"
+      }
+    },
+    {
+      "name": "ext-02",
+      "alt": "Facade with timber cladding and glass",
+      "services": [
+        "glazing-cladding"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1600573472592-401b489a3cdc",
+      "source_page": "https://unsplash.com/photos/1600573472592-401b489a3cdc",
+      "files": {
+        "1200x900": "assets/m/e1dd365570000f.webp",
+        "1920x800": "assets/m/7cf4d4eb4e96be.webp",
+        "720x900": "assets/m/5d36154d934ed5.webp",
+        "960x960": "assets/m/b8850d21e6c92d.webp",
+        "full": "assets/m/a4667c1d78f5da.webp"
+      }
+    },
+    {
+      "name": "ext-03",
+      "alt": "Clad facade with large glazed openings",
+      "services": [
+        "glazing-cladding"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1600585154526-990dced4db0d",
+      "source_page": "https://unsplash.com/photos/1600585154526-990dced4db0d",
+      "files": {
+        "1200x900": "assets/m/dda4878957caae.webp",
+        "1920x800": "assets/m/b6eba1898b0e53.webp",
+        "720x900": "assets/m/3e01a5eb8cb901.webp",
+        "960x960": "assets/m/88e6939ebf3c60.webp",
+        "full": "assets/m/6fa1622eb743b5.webp"
+      }
+    },
+    {
+      "name": "ext-04",
+      "alt": "Glass curtain-wall towers",
+      "services": [
+        "glazing-cladding"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab",
+      "source_page": "https://unsplash.com/photos/1486406146926-c627a92ad1ab",
+      "files": {
+        "1200x900": "assets/m/a18429a7672722.webp",
+        "1920x800": "assets/m/cc68aa014e0785.webp",
+        "720x900": "assets/m/d06376911a6a15.webp",
+        "960x960": "assets/m/fe0ff038dc11d1.webp",
+        "full": "assets/m/b77a4bfa0f05b0.webp"
+      }
+    },
+    {
+      "name": "ext-05",
+      "alt": "Building facade with glazing panels",
+      "services": [
+        "glazing-cladding"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00",
+      "source_page": "https://unsplash.com/photos/1545324418-cc1a3fa10c00",
+      "files": {
+        "1200x900": "assets/m/7d83574dca3330.webp",
+        "1920x800": "assets/m/2f36fb5019a4c4.webp",
+        "720x900": "assets/m/456b6adb9f3d3f.webp",
+        "960x960": "assets/m/d93c953190c9c6.webp",
+        "full": "assets/m/2d4ffb42e7a190.webp"
+      }
+    },
+    {
+      "name": "elec-01",
+      "alt": "Electrician fitting a wall switchboard",
+      "services": [
+        "electrical-plumbing"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1621905251189-08b45d6a269e",
+      "source_page": "https://unsplash.com/photos/1621905251189-08b45d6a269e",
+      "files": {
+        "1200x900": "assets/m/5fad88a3dcf81d.webp",
+        "1920x800": "assets/m/33966cf4b48e47.webp",
+        "720x900": "assets/m/9bdc6369ece12b.webp",
+        "960x960": "assets/m/c8881c68d0205a.webp",
+        "full": "assets/m/7a5332b08cfe0b.webp"
+      }
+    },
+    {
+      "name": "elec-02",
+      "alt": "Technician using a power tool during installation",
+      "services": [
+        "electrical-plumbing"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64",
+      "source_page": "https://unsplash.com/photos/1558618666-fcd25c85cd64",
+      "files": {
+        "1200x900": "assets/m/94a074259eb02f.webp",
+        "1920x800": "assets/m/5a4698f833a90c.webp",
+        "720x900": "assets/m/02a7a15cde69dd.webp",
+        "960x960": "assets/m/bdc1104f16e6a4.webp",
+        "full": "assets/m/57b51f30dbad8c.webp"
+      }
+    },
+    {
+      "name": "plumb-01",
+      "alt": "Plumber tightening pipe fittings",
+      "services": [
+        "electrical-plumbing"
+      ],
+      "source": "Pexels",
+      "source_url": "https://images.pexels.com/photos/32588548/pexels-photo-32588548.jpeg",
+      "source_page": "https://www.pexels.com/photo/32588548/",
+      "files": {
+        "1200x900": "assets/m/a9469c73a5e612.webp",
+        "1920x800": "assets/m/305b5805d5f4d0.webp",
+        "720x900": "assets/m/e0cb7acf021a7f.webp",
+        "960x960": "assets/m/3520cad37c28da.webp",
+        "full": "assets/m/34445e6ca74767.webp"
+      }
+    },
+    {
+      "name": "plumb-02",
+      "alt": "Pipe fittings being installed",
+      "services": [
+        "electrical-plumbing"
+      ],
+      "source": "Pexels",
+      "source_url": "https://images.pexels.com/photos/6419128/pexels-photo-6419128.jpeg",
+      "source_page": "https://www.pexels.com/photo/6419128/",
+      "files": {
+        "1200x900": "assets/m/f13185df6bb52a.webp",
+        "1920x800": "assets/m/241e116fa525e1.webp",
+        "720x900": "assets/m/276423409d2054.webp",
+        "960x960": "assets/m/e35e129f96df10.webp",
+        "full": "assets/m/9b4e8c69975209.webp"
+      }
+    },
+    {
+      "name": "carp-01",
+      "alt": "Carpenter cutting timber on site",
+      "services": [
+        "indoor-space-planning"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1589939705384-5185137a7f0f",
+      "source_page": "https://unsplash.com/photos/1589939705384-5185137a7f0f",
+      "files": {
+        "1200x900": "assets/m/70db974aba8db1.webp",
+        "1920x800": "assets/m/f95fab4f483540.webp",
+        "720x900": "assets/m/84b321f0ba0f5d.webp",
+        "960x960": "assets/m/9f2e0199b6941d.webp",
+        "full": "assets/m/ec525e6f1f6c7f.webp"
+      }
+    },
+    {
+      "name": "ceil-01",
+      "alt": "False ceiling with warm cove lighting",
+      "services": [
+        "false-ceiling"
+      ],
+      "source": "Pexels",
+      "source_url": "https://images.pexels.com/photos/15895800/pexels-photo-15895800.jpeg",
+      "source_page": "https://www.pexels.com/photo/15895800/",
+      "files": {
+        "1200x900": "assets/m/d845029ce9880a.webp",
+        "1920x800": "assets/m/7753a47ffd75d0.webp",
+        "720x900": "assets/m/558ab996e9f1cc.webp",
+        "960x960": "assets/m/93bfe3beb7cded.webp",
+        "full": "assets/m/bbc0651d4bedec.webp"
+      }
+    },
+    {
+      "name": "ceil-02",
+      "alt": "Sculpted ceiling with a skylight",
+      "services": [
+        "false-ceiling"
+      ],
+      "source": "Pexels",
+      "source_url": "https://images.pexels.com/photos/31735039/pexels-photo-31735039.jpeg",
+      "source_page": "https://www.pexels.com/photo/31735039/",
+      "files": {
+        "1200x900": "assets/m/1fc1a038bd38e7.webp",
+        "1920x800": "assets/m/e375b3ccaf7946.webp",
+        "720x900": "assets/m/0fd04f6286f773.webp",
+        "960x960": "assets/m/24bc2e313b7d0c.webp",
+        "full": "assets/m/26e95a30bb0a97.webp"
+      }
+    },
+    {
+      "name": "ceil-03",
+      "alt": "Office ceiling with recessed panel lights",
+      "services": [
+        "false-ceiling",
+        "cabin-and-partitions"
+      ],
+      "source": "Pexels",
+      "source_url": "https://images.pexels.com/photos/40325299/pexels-photo-40325299.jpeg",
+      "source_page": "https://www.pexels.com/photo/40325299/",
+      "files": {
+        "1200x900": "assets/m/2055b6a42617d8.webp",
+        "1920x800": "assets/m/f286d4cd876464.webp",
+        "720x900": "assets/m/754aa756c62e12.webp",
+        "960x960": "assets/m/4c906512f28601.webp",
+        "full": "assets/m/7bff8308061a47.webp"
+      }
+    },
+    {
+      "name": "ceil-04",
+      "alt": "Recessed round light in a gypsum ceiling",
+      "services": [
+        "false-ceiling",
+        "lights-works"
+      ],
+      "source": "Pexels",
+      "source_url": "https://images.pexels.com/photos/6333740/pexels-photo-6333740.jpeg",
+      "source_page": "https://www.pexels.com/photo/6333740/",
+      "files": {
+        "1200x900": "assets/m/c8bf4014cae4c1.webp",
+        "1920x800": "assets/m/00fc3aa7119436.webp",
+        "720x900": "assets/m/d397b04ba94f0c.webp",
+        "960x960": "assets/m/4404ec2fd0ed52.webp",
+        "full": "assets/m/298ed9d21cc738.webp"
+      }
+    },
+    {
+      "name": "light-01",
+      "alt": "Circular LED ring lights",
+      "services": [
+        "lights-works"
+      ],
+      "source": "Pexels",
+      "source_url": "https://images.pexels.com/photos/4064449/pexels-photo-4064449.jpeg",
+      "source_page": "https://www.pexels.com/photo/4064449/",
+      "files": {
+        "1200x900": "assets/m/20e0b6b9dab6f6.webp",
+        "1920x800": "assets/m/e6bdd8c3c9890c.webp",
+        "720x900": "assets/m/da13f663b237d6.webp",
+        "960x960": "assets/m/24f0cf0042ad23.webp",
+        "full": "assets/m/42fec483314c62.webp"
+      }
+    },
+    {
+      "name": "light-02",
+      "alt": "Floral pendant light fixture",
+      "services": [
+        "lights-works"
+      ],
+      "source": "Pexels",
+      "source_url": "https://images.pexels.com/photos/6186515/pexels-photo-6186515.jpeg",
+      "source_page": "https://www.pexels.com/photo/6186515/",
+      "files": {
+        "1200x900": "assets/m/e318f0f45d364d.webp",
+        "1920x800": "assets/m/2e6d4785a310d7.webp",
+        "720x900": "assets/m/c03e9cff7853af.webp",
+        "960x960": "assets/m/a6d85af9f05e68.webp",
+        "full": "assets/m/66d78e4f6c530e.webp"
+      }
+    },
+    {
+      "name": "light-03",
+      "alt": "Pendant lamp against a plain wall",
+      "services": [
+        "lights-works"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1524484485831-a92ffc0de03f",
+      "source_page": "https://unsplash.com/photos/1524484485831-a92ffc0de03f",
+      "files": {
+        "1200x900": "assets/m/f45fa4a0c02413.webp",
+        "1920x800": "assets/m/cd3b2cbfcbd2be.webp",
+        "720x900": "assets/m/afb4c338cccbc9.webp",
+        "960x960": "assets/m/08299e2615edac.webp",
+        "full": "assets/m/89d2960c62f5d1.webp"
+      }
+    },
+    {
+      "name": "light-04",
+      "alt": "Matte pendant lamp glowing softly",
+      "services": [
+        "lights-works"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1565814329452-e1efa11c5b89",
+      "source_page": "https://unsplash.com/photos/1565814329452-e1efa11c5b89",
+      "files": {
+        "1200x900": "assets/m/848db5b04e87cb.webp",
+        "1920x800": "assets/m/93f2c77e36eac7.webp",
+        "720x900": "assets/m/56f77ef87bcabc.webp",
+        "960x960": "assets/m/e8d1b71f364702.webp",
+        "full": "assets/m/f3c5c7d2bb5560.webp"
+      }
+    },
+    {
+      "name": "office-01",
+      "alt": "Office corridor with glass-walled cabins",
+      "services": [
+        "cabin-and-partitions",
+        "door-system"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1497366216548-37526070297c",
+      "source_page": "https://unsplash.com/photos/1497366216548-37526070297c",
+      "files": {
+        "1200x900": "assets/m/ba0d1b8c40ecee.webp",
+        "1920x800": "assets/m/74f7a26844cc2e.webp",
+        "720x900": "assets/m/808da220dbc6f2.webp",
+        "960x960": "assets/m/39ea889aab6e1a.webp",
+        "full": "assets/m/f249ace95d96f2.webp"
+      }
+    },
+    {
+      "name": "office-02",
+      "alt": "Open-plan office with industrial ceiling",
+      "services": [
+        "office"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1497366811353-6870744d04b2",
+      "source_page": "https://unsplash.com/photos/1497366811353-6870744d04b2",
+      "files": {
+        "1200x900": "assets/m/72801a7471ff3b.webp",
+        "1920x800": "assets/m/f004800c8ab1e4.webp",
+        "720x900": "assets/m/85a548213638ad.webp",
+        "960x960": "assets/m/63c0c916c2333a.webp",
+        "full": "assets/m/99b8b74b258ffc.webp"
+      }
+    },
+    {
+      "name": "office-03",
+      "alt": "Scandinavian-style office with warm desks",
+      "services": [
+        "office"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1524758631624-e2822e304c36",
+      "source_page": "https://unsplash.com/photos/1524758631624-e2822e304c36",
+      "files": {
+        "1200x1600": "assets/m/458d0e9ef023a9.webp",
+        "1200x900": "assets/m/643233b897ad70.webp",
+        "1920x1080": "assets/m/3e3662a84a098c.webp",
+        "1920x800": "assets/m/690e8ae9f62a20.webp",
+        "720x900": "assets/m/f90460bb271214.webp",
+        "750x1334": "assets/m/baca91ca183f6c.webp",
+        "960x960": "assets/m/40f18e8bfb0271.webp",
+        "full": "assets/m/5470e0d88d6feb.webp"
+      }
+    },
+    {
+      "name": "office-04",
+      "alt": "Collaborative workspace with long tables",
+      "services": [
+        "office"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1527192491265-7e15c55b1ed2",
+      "source_page": "https://unsplash.com/photos/1527192491265-7e15c55b1ed2",
+      "files": {
+        "1200x900": "assets/m/edebd4268014d1.webp",
+        "1920x800": "assets/m/c789d6cff90634.webp",
+        "720x900": "assets/m/da8a327b7e3905.webp",
+        "960x960": "assets/m/0eebef683f002f.webp",
+        "full": "assets/m/c4a88743b58a54.webp"
+      }
+    },
+    {
+      "name": "office-05",
+      "alt": "Boardroom with a long table and city views",
+      "services": [
+        "video-conferencing",
+        "office"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1431540015161-0bf868a2d407",
+      "source_page": "https://unsplash.com/photos/1431540015161-0bf868a2d407",
+      "files": {
+        "1200x900": "assets/m/2dbb4e05402c7c.webp",
+        "1920x800": "assets/m/4b0d5826ab8c28.webp",
+        "720x900": "assets/m/29464870af5597.webp",
+        "960x960": "assets/m/7ebceef2a547b8.webp",
+        "full": "assets/m/bee69e3087d60d.webp"
+      }
+    },
+    {
+      "name": "office-06",
+      "alt": "Workstation with a monitor by a window",
+      "services": [
+        "office",
+        "network-control"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1497215842964-222b430dc094",
+      "source_page": "https://unsplash.com/photos/1497215842964-222b430dc094",
+      "files": {
+        "1200x900": "assets/m/af33b22a93f976.webp",
+        "1920x800": "assets/m/ef71c0fe7a2d4f.webp",
+        "720x900": "assets/m/62525d27810c4b.webp",
+        "960x960": "assets/m/d87df8ea4a5e14.webp",
+        "full": "assets/m/c2c2d5e65bdfc5.webp"
+      }
+    },
+    {
+      "name": "office-07",
+      "alt": "Office lounge with planters and soft seating",
+      "services": [
+        "office"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1604328698692-f76ea9498e76",
+      "source_page": "https://unsplash.com/photos/1604328698692-f76ea9498e76",
+      "files": {
+        "1200x900": "assets/m/4ea3f5c0abfd78.webp",
+        "1920x800": "assets/m/b8405fbd4e5120.webp",
+        "720x900": "assets/m/7557a0b040f6a9.webp",
+        "960x960": "assets/m/9a0913ac30baa2.webp",
+        "full": "assets/m/8611b51a4130a3.webp"
+      }
+    },
+    {
+      "name": "office-08",
+      "alt": "Bright open office with workstations",
+      "services": [
+        "office",
+        "flooring-designs"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1577412647305-991150c7d163",
+      "source_page": "https://unsplash.com/photos/1577412647305-991150c7d163",
+      "files": {
+        "1200x900": "assets/m/7c93cfdacf3ae3.webp",
+        "1920x800": "assets/m/b48459a6ddca9c.webp",
+        "720x900": "assets/m/9b2b499adaae3d.webp",
+        "960x960": "assets/m/b0aa2262e3e99e.webp",
+        "full": "assets/m/c1875488001a45.webp"
+      }
+    },
+    {
+      "name": "office-09",
+      "alt": "Meeting space with tall windows",
+      "services": [
+        "office",
+        "video-conferencing"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1462826303086-329426d1aef5",
+      "source_page": "https://unsplash.com/photos/1462826303086-329426d1aef5",
+      "files": {
+        "1200x900": "assets/m/13ec1741b49ab8.webp",
+        "1920x800": "assets/m/5aea2e26e2ce42.webp",
+        "720x900": "assets/m/d9be5848b65eed.webp",
+        "960x960": "assets/m/1c048845ffd28c.webp",
+        "full": "assets/m/728be40610c4c0.webp"
+      }
+    },
+    {
+      "name": "office-10",
+      "alt": "Meeting room with a large table",
+      "services": [
+        "video-conferencing"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1517502884422-41eaead166d4",
+      "source_page": "https://unsplash.com/photos/1517502884422-41eaead166d4",
+      "files": {
+        "1200x900": "assets/m/e8d3ed932c9276.webp",
+        "1920x800": "assets/m/f548baeee47acf.webp",
+        "720x900": "assets/m/84e86d8c26e6bc.webp",
+        "960x960": "assets/m/7e3d6d8333ccdb.webp",
+        "full": "assets/m/31968cfa95bf90.webp"
+      }
+    },
+    {
+      "name": "part-01",
+      "alt": "Office hallway with glass partitions",
+      "services": [
+        "cabin-and-partitions",
+        "glazing-cladding"
+      ],
+      "source": "Pexels",
+      "source_url": "https://images.pexels.com/photos/33342708/pexels-photo-33342708.jpeg",
+      "source_page": "https://www.pexels.com/photo/33342708/",
+      "files": {
+        "1200x900": "assets/m/5aa6686370fcc6.webp",
+        "1920x800": "assets/m/49c94f90ccdb43.webp",
+        "720x900": "assets/m/65b6cf14bbca3d.webp",
+        "960x960": "assets/m/4dc7f951cfaecc.webp",
+        "full": "assets/m/1169fc4b4c9ab6.webp"
+      }
+    },
+    {
+      "name": "part-02",
+      "alt": "Workstations behind glass cabin walls",
+      "services": [
+        "cabin-and-partitions"
+      ],
+      "source": "Pexels",
+      "source_url": "https://images.pexels.com/photos/34823912/pexels-photo-34823912.jpeg",
+      "source_page": "https://www.pexels.com/photo/34823912/",
+      "files": {
+        "1200x900": "assets/m/3ba9fc75e5b7a4.webp",
+        "1920x800": "assets/m/db0365eee38117.webp",
+        "720x900": "assets/m/8e7408853de16f.webp",
+        "960x960": "assets/m/13176c17052526.webp",
+        "full": "assets/m/d11b4d4b409f60.webp"
+      }
+    },
+    {
+      "name": "part-03",
+      "alt": "Glass-walled office cabins",
+      "services": [
+        "cabin-and-partitions",
+        "door-system"
+      ],
+      "source": "Pexels",
+      "source_url": "https://images.pexels.com/photos/3801167/pexels-photo-3801167.jpeg",
+      "source_page": "https://www.pexels.com/photo/3801167/",
+      "files": {
+        "1200x900": "assets/m/1722e7e7bc6baf.webp",
+        "1920x800": "assets/m/2251b01c365543.webp",
+        "720x900": "assets/m/72580c315f433a.webp",
+        "960x960": "assets/m/a463affd4de6ee.webp",
+        "full": "assets/m/e4dedded285fed.webp"
+      }
+    },
+    {
+      "name": "part-04",
+      "alt": "Office glass doors and open layout",
+      "services": [
+        "door-system",
+        "cabin-and-partitions"
+      ],
+      "source": "Pexels",
+      "source_url": "https://images.pexels.com/photos/40236422/pexels-photo-40236422.jpeg",
+      "source_page": "https://www.pexels.com/photo/40236422/",
+      "files": {
+        "1200x900": "assets/m/107ab6a07628f1.webp",
+        "1920x800": "assets/m/dc60bcb8f5e123.webp",
+        "720x900": "assets/m/228f894d7b6951.webp",
+        "960x960": "assets/m/bd9a0573e74083.webp",
+        "full": "assets/m/c3d863d1694706.webp"
+      }
+    },
+    {
+      "name": "door-01",
+      "alt": "Tall timber double door",
+      "services": [
+        "door-system"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1558997519-83ea9252edf8",
+      "source_page": "https://unsplash.com/photos/1558997519-83ea9252edf8",
+      "files": {
+        "1200x900": "assets/m/f9b89e7e74c35d.webp",
+        "1920x800": "assets/m/eee182f358bfcd.webp",
+        "720x900": "assets/m/090ffc9b15ec68.webp",
+        "960x960": "assets/m/985bca8db102f3.webp",
+        "full": "assets/m/a4a1986d9c1dbe.webp"
+      }
+    },
+    {
+      "name": "door-02",
+      "alt": "Steel security vault door",
+      "services": [
+        "door-system",
+        "access-control"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1582139329536-e7284fece509",
+      "source_page": "https://unsplash.com/photos/1582139329536-e7284fece509",
+      "files": {
+        "1200x900": "assets/m/13cfc6b40871ff.webp",
+        "1920x800": "assets/m/f723752bb8c1e5.webp",
+        "720x900": "assets/m/468d124e155c5f.webp",
+        "960x960": "assets/m/622cd188a455d7.webp",
+        "full": "assets/m/aa3a92ceecbba7.webp"
+      }
+    },
+    {
+      "name": "cctv-01",
+      "alt": "Wall-mounted bullet CCTV camera",
+      "services": [
+        "cctv"
+      ],
+      "source": "Pexels",
+      "source_url": "https://images.pexels.com/photos/7508684/pexels-photo-7508684.jpeg",
+      "source_page": "https://www.pexels.com/photo/7508684/",
+      "files": {
+        "1200x900": "assets/m/80d8bf74520fd2.webp",
+        "1920x800": "assets/m/ba59fced7c065d.webp",
+        "720x900": "assets/m/6ad100d90c5f9a.webp",
+        "960x960": "assets/m/d3b88a95b0afd8.webp",
+        "full": "assets/m/014a5bed6ed422.webp"
+      }
+    },
+    {
+      "name": "cctv-02",
+      "alt": "Ceiling dome security camera",
+      "services": [
+        "cctv"
+      ],
+      "source": "Pexels",
+      "source_url": "https://images.pexels.com/photos/5589597/pexels-photo-5589597.jpeg",
+      "source_page": "https://www.pexels.com/photo/5589597/",
+      "files": {
+        "1200x900": "assets/m/46272196350809.webp",
+        "1920x800": "assets/m/9fe9374c56d928.webp",
+        "720x900": "assets/m/8f01016ec5e5e1.webp",
+        "960x960": "assets/m/5312cad33534b7.webp",
+        "full": "assets/m/a4829fea506266.webp"
+      }
+    },
+    {
+      "name": "cctv-03",
+      "alt": "Dome CCTV camera on a ceiling",
+      "services": [
+        "cctv"
+      ],
+      "source": "Pexels",
+      "source_url": "https://images.pexels.com/photos/7364948/pexels-photo-7364948.jpeg",
+      "source_page": "https://www.pexels.com/photo/7364948/",
+      "files": {
+        "1200x900": "assets/m/1752f6f41d7d68.webp",
+        "1920x800": "assets/m/dee9fdcc45e663.webp",
+        "720x900": "assets/m/4c5f1a166abbf5.webp",
+        "960x960": "assets/m/99b70acd929b00.webp",
+        "full": "assets/m/82e079c589298c.webp"
+      }
+    },
+    {
+      "name": "cctv-04",
+      "alt": "Array of security cameras",
+      "services": [
+        "cctv"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1557597774-9d273605dfa9",
+      "source_page": "https://unsplash.com/photos/1557597774-9d273605dfa9",
+      "files": {
+        "1200x900": "assets/m/a0f1f9f9a0b10b.webp",
+        "1920x800": "assets/m/44ff4caf718fef.webp",
+        "720x900": "assets/m/9944aa1fd55199.webp",
+        "960x960": "assets/m/a24fd420a47acd.webp",
+        "full": "assets/m/d3e8121e9a9f8f.webp"
+      }
+    },
+    {
+      "name": "access-01",
+      "alt": "Employee tapping an access card on a reader",
+      "services": [
+        "access-control"
+      ],
+      "source": "Pexels",
+      "source_url": "https://images.pexels.com/photos/13657375/pexels-photo-13657375.jpeg",
+      "source_page": "https://www.pexels.com/photo/13657375/",
+      "files": {
+        "1200x900": "assets/m/852a7dff080e83.webp",
+        "1920x800": "assets/m/e25b0138ba85e0.webp",
+        "720x900": "assets/m/7cfba91f54e5c4.webp",
+        "960x960": "assets/m/3e2ae6544b8df8.webp",
+        "full": "assets/m/ab99747c922473.webp"
+      }
+    },
+    {
+      "name": "access-02",
+      "alt": "Visitor using a fingerprint reader at reception",
+      "services": [
+        "access-control"
+      ],
+      "source": "Pexels",
+      "source_url": "https://images.pexels.com/photos/13657523/pexels-photo-13657523.jpeg",
+      "source_page": "https://www.pexels.com/photo/13657523/",
+      "files": {
+        "1200x900": "assets/m/697a16f703c869.webp",
+        "1920x800": "assets/m/bc7896c0bce079.webp",
+        "720x900": "assets/m/23b2972577c673.webp",
+        "960x960": "assets/m/970a4f6b72841b.webp",
+        "full": "assets/m/97e46d455819d0.webp"
+      }
+    },
+    {
+      "name": "access-03",
+      "alt": "Smart lock controlled from a phone",
+      "services": [
+        "access-control",
+        "door-system"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1558002038-1055907df827",
+      "source_page": "https://unsplash.com/photos/1558002038-1055907df827",
+      "files": {
+        "1200x900": "assets/m/4dbda70180f6aa.webp",
+        "1920x800": "assets/m/583f8fb91ef049.webp",
+        "720x900": "assets/m/0bce82ab984d88.webp",
+        "960x960": "assets/m/0f25f66f64bc4f.webp",
+        "full": "assets/m/c0aa48f6d34268.webp"
+      }
+    },
+    {
+      "name": "hvac-01",
+      "alt": "Outdoor air-conditioning unit",
+      "services": [
+        "havc-works"
+      ],
+      "source": "Pexels",
+      "source_url": "https://images.pexels.com/photos/41253546/pexels-photo-41253546.jpeg",
+      "source_page": "https://www.pexels.com/photo/41253546/",
+      "files": {
+        "1200x900": "assets/m/b9d953f073c022.webp",
+        "1920x800": "assets/m/a4b0bee989242a.webp",
+        "720x900": "assets/m/d363ea90c2cf87.webp",
+        "960x960": "assets/m/c373cdb32bfa9f.webp",
+        "full": "assets/m/f44d2aaa646be4.webp"
+      }
+    },
+    {
+      "name": "hvac-02",
+      "alt": "Technician servicing an air-conditioning unit",
+      "services": [
+        "havc-works"
+      ],
+      "source": "Pexels",
+      "source_url": "https://images.pexels.com/photos/5463581/pexels-photo-5463581.jpeg",
+      "source_page": "https://www.pexels.com/photo/5463581/",
+      "files": {
+        "1200x900": "assets/m/df11b95973b494.webp",
+        "1920x800": "assets/m/bcea4a6da64faf.webp",
+        "720x900": "assets/m/7a0b6623a3380f.webp",
+        "960x960": "assets/m/bcd78018391fd8.webp",
+        "full": "assets/m/dcd64bdf5e0f87.webp"
+      }
+    },
+    {
+      "name": "fire-01",
+      "alt": "Corridor with mounted fire extinguishers",
+      "services": [
+        "fire-and-safety"
+      ],
+      "source": "Pexels",
+      "source_url": "https://images.pexels.com/photos/13756513/pexels-photo-13756513.jpeg",
+      "source_page": "https://www.pexels.com/photo/13756513/",
+      "files": {
+        "1200x900": "assets/m/63cdcb17113b82.webp",
+        "1920x800": "assets/m/c8eeb0e10e554c.webp",
+        "720x900": "assets/m/6762d7552c2389.webp",
+        "960x960": "assets/m/373e7f028e524a.webp",
+        "full": "assets/m/6f758f9b4b4def.webp"
+      }
+    },
+    {
+      "name": "fire-02",
+      "alt": "Fire extinguisher on a white wall",
+      "services": [
+        "fire-and-safety"
+      ],
+      "source": "Pexels",
+      "source_url": "https://images.pexels.com/photos/19107333/pexels-photo-19107333.jpeg",
+      "source_page": "https://www.pexels.com/photo/19107333/",
+      "files": {
+        "1200x900": "assets/m/ce46acceb33382.webp",
+        "1920x800": "assets/m/d96974c23b1bee.webp",
+        "720x900": "assets/m/d58b29044b3af7.webp",
+        "960x960": "assets/m/04eff58e7c7f64.webp",
+        "full": "assets/m/bffd7e40cb9586.webp"
+      }
+    },
+    {
+      "name": "fire-03",
+      "alt": "Fire hose cabinet",
+      "services": [
+        "fire-and-safety"
+      ],
+      "source": "Pexels",
+      "source_url": "https://images.pexels.com/photos/30663290/pexels-photo-30663290.jpeg",
+      "source_page": "https://www.pexels.com/photo/30663290/",
+      "files": {
+        "1200x900": "assets/m/e7b352b6d348ee.webp",
+        "1920x800": "assets/m/d2b0ad76c64cbd.webp",
+        "720x900": "assets/m/1d3b9401e42abe.webp",
+        "960x960": "assets/m/eb172c93e1bccc.webp",
+        "full": "assets/m/de68f4486a4024.webp"
+      }
+    },
+    {
+      "name": "net-01",
+      "alt": "Server rack with neatly routed cables",
+      "services": [
+        "network-control"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31",
+      "source_page": "https://unsplash.com/photos/1558494949-ef010cbdcc31",
+      "files": {
+        "1200x900": "assets/m/44241a55ca8bbc.webp",
+        "1920x800": "assets/m/484853c6d1d95f.webp",
+        "720x900": "assets/m/96e315d67e52f0.webp",
+        "960x960": "assets/m/94469252029a30.webp",
+        "full": "assets/m/d100a2d2ed1ba9.webp"
+      }
+    },
+    {
+      "name": "net-02",
+      "alt": "Network switch close-up",
+      "services": [
+        "network-control"
+      ],
+      "source": "Pexels",
+      "source_url": "https://images.pexels.com/photos/2881227/pexels-photo-2881227.jpeg",
+      "source_page": "https://www.pexels.com/photo/2881227/",
+      "files": {
+        "1200x900": "assets/m/0c4fd69bd480fb.webp",
+        "1920x800": "assets/m/0efc73b4573f5b.webp",
+        "720x900": "assets/m/959f15ff398707.webp",
+        "960x960": "assets/m/c10fe202e5cc89.webp",
+        "full": "assets/m/a56d217d3ffd31.webp"
+      }
+    },
+    {
+      "name": "net-03",
+      "alt": "Structured network cabling",
+      "services": [
+        "network-control"
+      ],
+      "source": "Pexels",
+      "source_url": "https://images.pexels.com/photos/13963756/pexels-photo-13963756.jpeg",
+      "source_page": "https://www.pexels.com/photo/13963756/",
+      "files": {
+        "1200x900": "assets/m/1384b2f0ca615f.webp",
+        "1920x800": "assets/m/14f94fc9040b91.webp",
+        "720x900": "assets/m/e063b627fb019c.webp",
+        "960x960": "assets/m/ab5e4377cb848d.webp",
+        "full": "assets/m/03a5909d6b2cb6.webp"
+      }
+    },
+    {
+      "name": "net-04",
+      "alt": "Patch panel with network cables",
+      "services": [
+        "network-control"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1544197150-b99a580bb7a8",
+      "source_page": "https://unsplash.com/photos/1544197150-b99a580bb7a8",
+      "files": {
+        "1200x900": "assets/m/996a21a77ad68d.webp",
+        "1920x800": "assets/m/9d2eafe8f25bdb.webp",
+        "720x900": "assets/m/fe7477caa11718.webp",
+        "960x960": "assets/m/ee9752eabc8a2a.webp",
+        "full": "assets/m/ee5e3a5104fa67.webp"
+      }
+    },
+    {
+      "name": "vc-01",
+      "alt": "Modern conference room with a display",
+      "services": [
+        "video-conferencing"
+      ],
+      "source": "Pexels",
+      "source_url": "https://images.pexels.com/photos/6949365/pexels-photo-6949365.jpeg",
+      "source_page": "https://www.pexels.com/photo/6949365/",
+      "files": {
+        "1200x900": "assets/m/0df4b0641cd9d1.webp",
+        "1920x800": "assets/m/4b61ee0d02b84c.webp",
+        "720x900": "assets/m/9f0e52856ea062.webp",
+        "960x960": "assets/m/43e3bb27130f10.webp",
+        "full": "assets/m/9a60fc0dfdde09.webp"
+      }
+    },
+    {
+      "name": "vc-02",
+      "alt": "Training room with a projector screen",
+      "services": [
+        "video-conferencing"
+      ],
+      "source": "Pexels",
+      "source_url": "https://images.pexels.com/photos/8761301/pexels-photo-8761301.jpeg",
+      "source_page": "https://www.pexels.com/photo/8761301/",
+      "files": {
+        "1200x900": "assets/m/6c352053eabee7.webp",
+        "1920x800": "assets/m/6761cfd6a51cc0.webp",
+        "720x900": "assets/m/69d95606b8bb14.webp",
+        "960x960": "assets/m/56a682a9af9f5d.webp",
+        "full": "assets/m/3839ddf54a6514.webp"
+      }
+    },
+    {
+      "name": "vc-03",
+      "alt": "Video call on a screen in a meeting room",
+      "services": [
+        "video-conferencing"
+      ],
+      "source": "Pexels",
+      "source_url": "https://images.pexels.com/photos/39190496/pexels-photo-39190496.jpeg",
+      "source_page": "https://www.pexels.com/photo/39190496/",
+      "files": {
+        "1200x900": "assets/m/b87772b7af4d54.webp",
+        "1920x800": "assets/m/77b8377f798cd0.webp",
+        "720x900": "assets/m/1825c3c90c123b.webp",
+        "960x960": "assets/m/1eab28d8525b0d.webp",
+        "full": "assets/m/2d547a7cc90534.webp"
+      }
+    },
+    {
+      "name": "vc-04",
+      "alt": "Laptop showing a group video call",
+      "services": [
+        "video-conferencing"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1588196749597-9ff075ee6b5b",
+      "source_page": "https://unsplash.com/photos/1588196749597-9ff075ee6b5b",
+      "files": {
+        "1200x900": "assets/m/9604a453e79f09.webp",
+        "1920x800": "assets/m/cfefd56a051087.webp",
+        "720x900": "assets/m/65627c1bb42d71.webp",
+        "960x960": "assets/m/7f21508a9e228a.webp",
+        "full": "assets/m/74cd86ade12020.webp"
+      }
+    },
+    {
+      "name": "vc-05",
+      "alt": "Conference room with chairs and a TV",
+      "services": [
+        "video-conferencing"
+      ],
+      "source": "Pexels",
+      "source_url": "https://images.pexels.com/photos/29277930/pexels-photo-29277930.jpeg",
+      "source_page": "https://www.pexels.com/photo/29277930/",
+      "files": {
+        "1200x900": "assets/m/5c7fdd3662590b.webp",
+        "1920x800": "assets/m/1d4008618d5236.webp",
+        "720x900": "assets/m/0589230c1801ad.webp",
+        "960x960": "assets/m/ef20c40fcdbf05.webp",
+        "full": "assets/m/d536334bfc4800.webp"
+      }
+    },
+    {
+      "name": "comm-01",
+      "alt": "Boutique retail store with display shelving",
+      "services": [
+        "commercial"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1441986300917-64674bd600d8",
+      "source_page": "https://unsplash.com/photos/1441986300917-64674bd600d8",
+      "files": {
+        "1200x900": "assets/m/560a2cc3a6f985.webp",
+        "1920x800": "assets/m/14b599e72ea144.webp",
+        "720x900": "assets/m/c434cd49a09421.webp",
+        "960x960": "assets/m/b006e226dc4d61.webp",
+        "full": "assets/m/2671576edd031e.webp"
+      }
+    },
+    {
+      "name": "comm-02",
+      "alt": "Restaurant interior with warm lighting",
+      "services": [
+        "commercial",
+        "lights-works"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4",
+      "source_page": "https://unsplash.com/photos/1517248135467-4c7edcad34c4",
+      "files": {
+        "1200x1600": "assets/m/fb11ca3f44ef6c.webp",
+        "1200x900": "assets/m/096a23eb1b5dda.webp",
+        "1920x1080": "assets/m/caf879b14e496a.webp",
+        "1920x800": "assets/m/9f6d4a4b3aa332.webp",
+        "720x900": "assets/m/abfe4579230cf9.webp",
+        "750x1334": "assets/m/ebfedbd4fb8e9f.webp",
+        "960x960": "assets/m/9aff8a46ef22d8.webp",
+        "full": "assets/m/40dc4c0e8c9152.webp"
+      }
+    },
+    {
+      "name": "comm-03",
+      "alt": "Restaurant floor seen from above",
+      "services": [
+        "commercial"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1559329007-40df8a9345d8",
+      "source_page": "https://unsplash.com/photos/1559329007-40df8a9345d8",
+      "files": {
+        "1200x900": "assets/m/87766c43ebe8d1.webp",
+        "1920x800": "assets/m/d45162c4403e60.webp",
+        "720x900": "assets/m/793a29bf5b5a3c.webp",
+        "960x960": "assets/m/6e654f7ded1432.webp",
+        "full": "assets/m/5b0b7960010d9c.webp"
+      }
+    },
+    {
+      "name": "comm-04",
+      "alt": "Hotel with landscaped grounds",
+      "services": [
+        "commercial"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1566073771259-6a8506099945",
+      "source_page": "https://unsplash.com/photos/1566073771259-6a8506099945",
+      "files": {
+        "1200x900": "assets/m/711ece0bd3812b.webp",
+        "1920x800": "assets/m/a90fa30a999592.webp",
+        "720x900": "assets/m/995389185dc53c.webp",
+        "960x960": "assets/m/d0182c87f03155.webp",
+        "full": "assets/m/35275df08bea41.webp"
+      }
+    },
+    {
+      "name": "comm-05",
+      "alt": "Resort deck with loungers",
+      "services": [
+        "commercial",
+        "outdoor-utility"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1584132967334-10e028bd69f7",
+      "source_page": "https://unsplash.com/photos/1584132967334-10e028bd69f7",
+      "files": {
+        "1200x900": "assets/m/477117ad5aeaf6.webp",
+        "1920x800": "assets/m/abfe32d7d6a842.webp",
+        "720x900": "assets/m/aa4593f71b5c86.webp",
+        "960x960": "assets/m/53126303cfa826.webp",
+        "full": "assets/m/4e8a88da1c5272.webp"
+      }
+    },
+    {
+      "name": "comm-06",
+      "alt": "Lit residence exterior at night",
+      "services": [
+        "glazing-cladding"
+      ],
+      "source": "Unsplash",
+      "source_url": "https://images.unsplash.com/photo-1600585153490-76fb20a32601",
+      "source_page": "https://unsplash.com/photos/1600585153490-76fb20a32601",
+      "files": {
+        "1200x900": "assets/m/fb8ae06705b3da.webp",
+        "1920x800": "assets/m/9dc6e2e1c6308c.webp",
+        "720x900": "assets/m/75fe0e51cc69b9.webp",
+        "960x960": "assets/m/b5f1c9453d36b6.webp",
+        "full": "assets/m/c7e899cc721668.webp"
+      }
+    }
+  ]
+}
